@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "node_id": "community-02",
+  "updated_at": "2026-12-10T18:20:53Z",
+  "record_count": 3,
+  "records": [
+    {
+      "ip": "193.47.62.152",
+      "scenarios": [
+        "ssh-brute-force",
+        "ssh-repeat-offender"
+      ],
+      "score": 120,
+      "events": 35,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-11",
+      "reported_at": "2026-12-10T18:20:53Z"
+    },
+    {
+      "ip": "200.155.66.2",
+      "scenarios": [
+        "ssh-brute-force"
+      ],
+      "score": 80,
+      "events": 22,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-11",
+      "reported_at": "2026-12-10T18:20:53Z"
+    },
+    {
+      "ip": "2.57.122.166",
+      "scenarios": [
+        "ssh-user-enumeration"
+      ],
+      "score": 65,
+      "events": 18,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-11",
+      "reported_at": "2026-12-10T18:20:53Z"
+    }
+  ]
+}
