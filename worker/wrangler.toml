@@ -1,6 +1,7 @@
 name = "ssh-guard-cti-gateway"
 main = "worker.js"
-compatibility_date = "2026-01-01"
+compatibility_date = "2025-11-01"
 
 [vars]
 GITHUB_REPO = "cyz-domo/ssh-guard-cti"
+RATE_LIMIT_PER_MIN = "6"

@@ -3,3 +3,7 @@ __pycache__/
 *.tmp
 .DS_Store
 /tmp/
+node_modules/
+.wrangler/
+.dev.vars
+
