@@ -10,6 +10,9 @@ on:
       - "site/index.html"
       - "site/style.css"
       - "site/app.js"
+  workflow_run:
+    workflows: ["Ingest Node Report"]
+    types: [completed]
   schedule:
     - cron: "15 */6 * * *"
   workflow_dispatch:
