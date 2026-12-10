@@ -17,16 +17,20 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Validate and ingest sanitized report payload
+      - name: Sync latest main, validate and ingest sanitized report payload
         env:
           PAYLOAD_JSON: ${{ toJson(github.event.client_payload) }}
         run: |
+          git pull --ff-only origin main
           printf '%s' "$PAYLOAD_JSON" | python3 scripts/ingest.py --input -
 
       - name: Commit ingested node snapshot
