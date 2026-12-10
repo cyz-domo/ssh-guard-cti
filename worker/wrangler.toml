@@ -2,6 +2,19 @@ name = "ssh-guard-cti-gateway"
 main = "worker.js"
 compatibility_date = "2025-11-01"
 
+routes = [
+  { pattern = "ssh-guard.6143443.xyz", custom_domain = true }
+]
+
 [vars]
 GITHUB_REPO = "cyz-domo/ssh-guard-cti"
 RATE_LIMIT_PER_MIN = "6"
+
+# Cloudflare Zero Trust Access (set via `wrangler secret put` or here):
+# CF_ACCESS_TEAM_DOMAIN = "your-team.cloudflareaccess.com"
+# CF_ACCESS_AUD = "your-access-application-aud-tag"
+# ADMIN_EMAILS = "you@example.com"
+
+[[kv_namespaces]]
+binding = "NODES_KV"
+id = "b735ad7af931418ea155be55e16c7992"

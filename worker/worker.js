@@ -1,20 +1,10 @@
 /**
- * SSH Guard CTI - Open Community Reporting Gateway (Cloudflare Worker)
- *
- * Routes:
- *   GET  /           -> gateway info
- *   GET  /healthz    -> liveness check
- *   POST /v1/verify  -> verify node_id + Bearer token without dispatching
- *   POST /v1/report  -> validate, sanitize, rate-limit, and forward to GitHub repository_dispatch
- *
- * Required Secrets (set via `wrangler secret put`):
- *   GITHUB_TOKEN     - Fine-grained PAT with `Contents: Read and write` on GITHUB_REPO
- *   NODE_TOKENS_JSON - JSON object mapping node_id -> secret token, e.g. {"community-01":"sgcti_..."}
- *
- * Vars (wrangler.toml):
- *   GITHUB_REPO      - Target CTI repo, e.g. "cyz-domo/ssh-guard-cti"
- *   RATE_LIMIT_PER_MIN - Max report batches per node per minute (default: 6)
+ * SSH Guard CTI - Community Reporting Gateway, OAuth Burn-After-Reading Claim & Zero Trust Admin Console.
  */
+
+import { handleAdminRoute } from "./admin.js";
+import { cleanGithubToken, jsonRes, safeEqual, sha256Hex } from "./auth.js";
+import { handleClaimRoute } from "./claim.js";
 
 const NODE_ID_RE = /^[a-z0-9][a-z0-9_-]{1,31}$/;
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -38,33 +28,8 @@ const NEVER_IPS = new Set([
   "2001:4860:4860::8888", "2001:4860:4860::8844",
 ]);
 
-function jsonRes(obj, status = 200, extraHeaders = {}) {
-  return new Response(JSON.stringify(obj), {
-    status,
-    headers: {
-      "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": "no-store",
-      "X-Content-Type-Options": "nosniff",
-      ...extraHeaders,
-    },
-  });
-}
+export { safeEqual };
 
-/** Constant-time string comparison to avoid timing leaks on Bearer tokens. */
-export function safeEqual(a, b) {
-  if (typeof a !== "string" || typeof b !== "string") return false;
-  const enc = new TextEncoder();
-  const ba = enc.encode(a);
-  const bb = enc.encode(b);
-  const len = Math.max(ba.length, bb.length);
-  let diff = ba.length ^ bb.length;
-  for (let i = 0; i < len; i++) {
-    diff |= (ba[i] || 0) ^ (bb[i] || 0);
-  }
-  return diff === 0;
-}
-
-/** Check IPv4 and reject private/loopback/CGNAT/link-local/documentation/multicast ranges. */
 function isGlobalIPv4(ip) {
   const parts = ip.split(".");
   if (parts.length !== 4) return false;
@@ -77,19 +42,18 @@ function isGlobalIPv4(ip) {
   }
   const [a, b, c] = nums;
   if (a === 0 || a === 10 || a === 127) return false;
-  if (a === 100 && b >= 64 && b <= 127) return false; // CGNAT
-  if (a === 169 && b === 254) return false; // link-local
-  if (a === 172 && b >= 16 && b <= 31) return false; // RFC1918
-  if (a === 192 && b === 168) return false; // RFC1918
-  if (a === 192 && b === 0 && c === 2) return false; // TEST-NET-1
-  if (a === 198 && b === 51 && c === 100) return false; // TEST-NET-2
-  if (a === 203 && b === 0 && c === 113) return false; // TEST-NET-3
-  if (a === 198 && (b === 18 || b === 19)) return false; // benchmark
-  if (a >= 224) return false; // multicast & reserved
+  if (a === 100 && b >= 64 && b <= 127) return false;
+  if (a === 169 && b === 254) return false;
+  if (a === 172 && b >= 16 && b <= 31) return false;
+  if (a === 192 && b === 168) return false;
+  if (a === 192 && b === 0 && c === 2) return false;
+  if (a === 198 && b === 51 && c === 100) return false;
+  if (a === 203 && b === 0 && c === 113) return false;
+  if (a === 198 && (b === 18 || b === 19)) return false;
+  if (a >= 224) return false;
   return true;
 }
 
-/** Basic IPv6 syntax + global unicast check (rejects ::1, fe80::/10, fc00::/7, ff00::/8, 2001:db8::/32). */
 function isGlobalIPv6(ip) {
   if (!ip.includes(":") || ip.length < 3 || ip.length > 45) return false;
   if (!/^[0-9a-fA-F:]+$/.test(ip)) return false;
@@ -97,22 +61,20 @@ function isGlobalIPv6(ip) {
   const low = ip.toLowerCase();
   if (low === "::" || low === "::1") return false;
   const firstHex = low.split(":")[0];
-  if (!firstHex) return false; // ::xxxx non-global / deprecated
+  if (!firstHex) return false;
   const first = parseInt(firstHex, 16);
   if (Number.isNaN(first) || first > 0xffff) return false;
-  if ((first & 0xfe00) === 0xfc00) return false; // fc00::/7 ULA
-  if ((first & 0xffc0) === 0xfe80) return false; // fe80::/10 link-local
-  if ((first & 0xff00) === 0xff00) return false; // multicast
-  if (low.startsWith("2001:db8:") || low.startsWith("2001:0db8:")) return false; // documentation
+  if ((first & 0xfe00) === 0xfc00) return false;
+  if ((first & 0xffc0) === 0xfe80) return false;
+  if ((first & 0xff00) === 0xff00) return false;
+  if (low.startsWith("2001:db8:") || low.startsWith("2001:0db8:")) return false;
   return true;
 }
 
 export function normalizeAndValidateGlobalIp(raw) {
   const s = String(raw || "").trim().replace(/^\[|\]$/g, "").toLowerCase();
   if (!s || NEVER_IPS.has(s)) return null;
-  if (s.includes(":")) {
-    return isGlobalIPv6(s) ? s : null;
-  }
+  if (s.includes(":")) return isGlobalIPv6(s) ? s : null;
   return isGlobalIPv4(s) ? s : null;
 }
 
@@ -122,22 +84,13 @@ export function sanitizeRecords(rawRecords, todayUtc) {
   const seen = new Set();
 
   for (const rec of rawRecords) {
-    if (!rec || typeof rec !== "object") {
-      dropped++;
-      continue;
-    }
+    if (!rec || typeof rec !== "object") { dropped++; continue; }
     const ip = normalizeAndValidateGlobalIp(rec.ip);
-    if (!ip || seen.has(ip)) {
-      dropped++;
-      continue;
-    }
+    if (!ip || seen.has(ip)) { dropped++; continue; }
     const scenarios = Array.from(
       new Set((Array.isArray(rec.scenarios) ? rec.scenarios : []).map(String).filter((s) => ALLOWED_SCENARIOS.has(s)))
     ).sort();
-    if (!scenarios.length) {
-      dropped++;
-      continue;
-    }
+    if (!scenarios.length) { dropped++; continue; }
     const scoreRaw = Number(rec.score ?? 0);
     const eventsRaw = Number(rec.events ?? 1);
     const score = Number.isFinite(scoreRaw) ? Math.max(0, Math.min(100000, Math.floor(scoreRaw))) : 0;
@@ -146,25 +99,47 @@ export function sanitizeRecords(rawRecords, todayUtc) {
     const lastDay = DAY_RE.test(String(rec.last_day || "").slice(0, 10)) ? String(rec.last_day).slice(0, 10) : todayUtc;
 
     seen.add(ip);
-    accepted.push({
-      ip,
-      scenarios,
-      score,
-      events,
-      first_day: firstDay,
-      last_day: lastDay,
-    });
+    accepted.push({ ip, scenarios, score, events, first_day: firstDay, last_day: lastDay });
   }
   return { accepted, dropped };
 }
 
-function loadTokenMap(env) {
+function loadLegacyTokenMap(env) {
+  if (!env.NODE_TOKENS_JSON) return {};
   try {
-    const parsed = JSON.parse(env.NODE_TOKENS_JSON || "{}");
-    return parsed && typeof parsed === "object" ? parsed : {};
+    const parsed = JSON.parse(env.NODE_TOKENS_JSON);
+    return parsed && typeof parsed === "object" ? parsed : null;
   } catch (_) {
     return null;
   }
+}
+
+async function authenticateNode(nodeId, token, env) {
+  // 1. Primary: Cloudflare KV (SHA-256 hash stored, never plaintext)
+  if (env.NODES_KV) {
+    const rec = await env.NODES_KV.get("node:" + nodeId, "json");
+    if (rec) {
+      if (rec.status !== "active") {
+        return { ok: false, status: 403, error: "node credential has been revoked" };
+      }
+      const incomingHash = await sha256Hex(token);
+      if (safeEqual(incomingHash, String(rec.token_hash || ""))) {
+        return { ok: true, source: "kv", rec };
+      }
+      return { ok: false, status: 403, error: "unauthorized node_id or token" };
+    }
+  }
+
+  // 2. Fallback: legacy NODE_TOKENS_JSON secret
+  const tokenMap = loadLegacyTokenMap(env);
+  if (tokenMap === null) {
+    return { ok: false, status: 500, error: "gateway NODE_TOKENS_JSON misconfigured" };
+  }
+  const expected = tokenMap[nodeId];
+  if (expected && safeEqual(token, String(expected))) {
+    return { ok: true, source: "secret", rec: null };
+  }
+  return { ok: false, status: 403, error: "unauthorized node_id or token" };
 }
 
 async function checkRateLimit(nodeId, limitPerMin) {
@@ -175,37 +150,36 @@ async function checkRateLimit(nodeId, limitPerMin) {
   const key = new Request(`https://ratelimit.ssh-guard-cti.internal/${encodeURIComponent(nodeId)}/${bucket}`);
   const cache = caches.default;
   const hit = await cache.match(key);
-  let count = 0;
-  if (hit) {
-    count = Number(await hit.text()) || 0;
-  }
-  if (count >= limitPerMin) {
-    return { allowed: false, remaining: 0 };
-  }
+  let count = hit ? Number(await hit.text()) || 0 : 0;
+  if (count >= limitPerMin) return { allowed: false, remaining: 0 };
   const nextCount = count + 1;
-  await cache.put(
-    key,
-    new Response(String(nextCount), {
-      headers: { "Cache-Control": "max-age=65" },
-    })
-  );
+  await cache.put(key, new Response(String(nextCount), { headers: { "Cache-Control": "max-age=65" } }));
   return { allowed: true, remaining: Math.max(0, limitPerMin - nextCount) };
 }
 
-export async function handleRequest(request, env, fetchImpl = fetch) {
+export async function handleRequest(request, env, fetchImpl = fetch, ctx = null) {
   const url = new URL(request.url);
+  const path = url.pathname;
 
-  if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/healthz")) {
+  if (path === "/admin" || path.startsWith("/admin/")) {
+    return handleAdminRoute(request, env, fetchImpl);
+  }
+  if (path.startsWith("/claim/")) {
+    return handleClaimRoute(request, env, fetchImpl);
+  }
+
+  if (request.method === "GET" && (path === "/" || path === "/healthz")) {
     return jsonRes({
       ok: true,
       service: "ssh-guard-cti-gateway",
+      version: "2.0",
       repo: env.GITHUB_REPO || "cyz-domo/ssh-guard-cti",
       portal: "https://cyz-domo.github.io/ssh-guard-cti/",
-      endpoints: ["GET /healthz", "POST /v1/verify", "POST /v1/report"],
+      endpoints: ["GET /healthz", "POST /v1/verify", "POST /v1/report", "GET /claim/<id>", "GET /admin"],
     });
   }
 
-  if (request.method !== "POST" || (url.pathname !== "/v1/report" && url.pathname !== "/v1/verify")) {
+  if (request.method !== "POST" || (path !== "/v1/report" && path !== "/v1/verify")) {
     return jsonRes({ error: "not found" }, 404);
   }
 
@@ -214,11 +188,9 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
     return jsonRes({ error: "Content-Type must be application/json" }, 415);
   }
 
-  const auth = request.headers.get("Authorization") || "";
-  const token = auth.startsWith("Bearer ") ? auth.slice(7).trim() : "";
-  if (!token) {
-    return jsonRes({ error: "missing Bearer token" }, 401);
-  }
+  const authHdr = request.headers.get("Authorization") || "";
+  const token = authHdr.startsWith("Bearer ") ? authHdr.slice(7).trim() : "";
+  if (!token) return jsonRes({ error: "missing Bearer token" }, 401);
 
   const text = await request.text();
   if (text.length === 0 || text.length > MAX_BODY_BYTES) {
@@ -237,17 +209,13 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
     return jsonRes({ error: "invalid node_id format" }, 400);
   }
 
-  const tokenMap = loadTokenMap(env);
-  if (tokenMap === null) {
-    return jsonRes({ error: "gateway NODE_TOKENS_JSON misconfigured" }, 500);
-  }
-  const expected = tokenMap[nodeId];
-  if (!expected || !safeEqual(token, String(expected))) {
-    return jsonRes({ error: "unauthorized node_id or token" }, 403);
+  const authRes = await authenticateNode(nodeId, token, env);
+  if (!authRes.ok) {
+    return jsonRes({ error: authRes.error }, authRes.status);
   }
 
-  if (url.pathname === "/v1/verify") {
-    return jsonRes({ ok: true, node_id: nodeId, repo: env.GITHUB_REPO || "cyz-domo/ssh-guard-cti" }, 200);
+  if (path === "/v1/verify") {
+    return jsonRes({ ok: true, node_id: nodeId, auth_source: authRes.source, repo: env.GITHUB_REPO || "cyz-domo/ssh-guard-cti" }, 200);
   }
 
   const limitPerMin = Math.max(1, Number(env.RATE_LIMIT_PER_MIN || 6));
@@ -266,19 +234,13 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
     return jsonRes({ error: "no valid global attacker records after sanitization", dropped }, 400);
   }
 
-  const ghToken = String(env.GITHUB_TOKEN || "")
-    .trim()
-    .replace(/^Bearer\s+/i, "")
-    .replace(/^["']|["']$/g, "");
+  const ghToken = cleanGithubToken(env);
   const ghRepo = String(env.GITHUB_REPO || "").trim();
   if (!ghToken || !ghRepo) {
     return jsonRes({ error: "gateway missing GITHUB_TOKEN or GITHUB_REPO" }, 500);
   }
   if (/[\s=]/.test(ghToken)) {
-    return jsonRes(
-      { error: "GITHUB_TOKEN secret format invalid (contains whitespace or '='); re-set with raw github_pat_..." },
-      500
-    );
+    return jsonRes({ error: "GITHUB_TOKEN secret format invalid (contains whitespace or '=')" }, 500);
   }
 
   const dispatchRes = await fetchImpl(`https://api.github.com/repos/${ghRepo}/dispatches`, {
@@ -286,22 +248,30 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
     headers: {
       Authorization: `Bearer ${ghToken}`,
       Accept: "application/vnd.github+json",
-      "User-Agent": "ssh-guard-cti-gateway/1.1",
+      "User-Agent": "ssh-guard-cti-gateway/2.0",
       "Content-Type": "application/json",
       "X-GitHub-Api-Version": "2022-11-28",
     },
     body: JSON.stringify({
       event_type: "ssh_guard_report",
-      client_payload: {
-        node_id: nodeId,
-        records: accepted,
-      },
+      client_payload: { node_id: nodeId, records: accepted },
     }),
   });
 
   if (!dispatchRes.ok) {
     const detail = (await dispatchRes.text().catch(() => "")).slice(0, 300);
     return jsonRes({ error: "upstream dispatch failed", upstream_status: dispatchRes.status, detail }, 502);
+  }
+
+  // Update node usage metrics in KV asynchronously
+  if (authRes.source === "kv" && authRes.rec && env.NODES_KV) {
+    const rec = authRes.rec;
+    rec.last_seen_at = Math.floor(Date.now() / 1000);
+    rec.total_reports = (rec.total_reports || 0) + 1;
+    rec.total_ips = (rec.total_ips || 0) + accepted.length;
+    const putPromise = env.NODES_KV.put("node:" + nodeId, JSON.stringify(rec));
+    if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(putPromise);
+    else await putPromise;
   }
 
   return jsonRes(
@@ -317,7 +287,7 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
 }
 
 export default {
-  fetch(request, env) {
-    return handleRequest(request, env);
+  fetch(request, env, ctx) {
+    return handleRequest(request, env, fetch, ctx);
   },
 };
