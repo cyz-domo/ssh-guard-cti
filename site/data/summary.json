@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:21:12Z",
+  "generated_at": "2026-12-10T18:30:48Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -382,7 +382,7 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-10T18:02:14Z",
+      "updated_at": "2026-12-10T18:30:22Z",
       "active_ips": 288
     }
   ]
