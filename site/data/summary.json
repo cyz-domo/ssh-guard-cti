@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:46:04Z",
+  "generated_at": "2026-12-10T17:46:46Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -136,9 +136,240 @@
       "new": 22
     }
   ],
-  "top_countries": [],
-  "top_asns": [],
-  "provider_types": [],
+  "top_countries": [
+    {
+      "cc": "US",
+      "country": "美国",
+      "count": 42,
+      "high": 42
+    },
+    {
+      "cc": "BR",
+      "country": "巴西",
+      "count": 22,
+      "high": 22
+    },
+    {
+      "cc": "KR",
+      "country": "韩国",
+      "count": 20,
+      "high": 20
+    },
+    {
+      "cc": "ID",
+      "country": "印度尼西亚",
+      "count": 19,
+      "high": 19
+    },
+    {
+      "cc": "HK",
+      "country": "香港",
+      "count": 16,
+      "high": 16
+    },
+    {
+      "cc": "IN",
+      "country": "印度",
+      "count": 14,
+      "high": 14
+    },
+    {
+      "cc": "SG",
+      "country": "新加坡",
+      "count": 14,
+      "high": 14
+    },
+    {
+      "cc": "CN",
+      "country": "中国",
+      "count": 14,
+      "high": 14
+    },
+    {
+      "cc": "FR",
+      "country": "法国",
+      "count": 12,
+      "high": 12
+    },
+    {
+      "cc": "JP",
+      "country": "日本",
+      "count": 10,
+      "high": 10
+    },
+    {
+      "cc": "VN",
+      "country": "越南",
+      "count": 9,
+      "high": 9
+    },
+    {
+      "cc": "CO",
+      "country": "哥伦比亚",
+      "count": 7,
+      "high": 7
+    },
+    {
+      "cc": "DE",
+      "country": "德国",
+      "count": 7,
+      "high": 7
+    },
+    {
+      "cc": "SN",
+      "country": "塞内加尔",
+      "count": 5,
+      "high": 5
+    },
+    {
+      "cc": "MX",
+      "country": "墨西哥",
+      "count": 5,
+      "high": 5
+    }
+  ],
+  "top_asns": [
+    {
+      "num": 132203,
+      "org": "Tencent Building, Kejizhongyi Avenue",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 22,
+      "high": 22
+    },
+    {
+      "num": 31898,
+      "org": "Oracle Corporation",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 19,
+      "high": 19
+    },
+    {
+      "num": 8075,
+      "org": "Microsoft Corporation",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 18,
+      "high": 18
+    },
+    {
+      "num": 16276,
+      "org": "OVH SAS",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 15,
+      "high": 15
+    },
+    {
+      "num": 4766,
+      "org": "Korea Telecom",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 13,
+      "high": 13
+    },
+    {
+      "num": 135377,
+      "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 9,
+      "high": 9
+    },
+    {
+      "num": 14061,
+      "org": "DigitalOcean, LLC",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 8,
+      "high": 8
+    },
+    {
+      "num": 8346,
+      "org": "IDDQD-AS",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 5,
+      "high": 5
+    },
+    {
+      "num": 150436,
+      "org": "Byteplus Pte. Ltd.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 5,
+      "high": 5
+    },
+    {
+      "num": 8151,
+      "org": "UNINET",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 3209,
+      "org": "Vodafone GmbH",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 3786,
+      "org": "LG DACOM Corporation",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 138152,
+      "org": "YISU CLOUD LTD",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 28548,
+      "org": "Cablevision, S.A. de C.V.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 2,
+      "high": 2
+    },
+    {
+      "num": 141679,
+      "org": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 2,
+      "high": 2
+    }
+  ],
+  "provider_types": [
+    {
+      "type": "other",
+      "label": "其他网络",
+      "count": 124,
+      "high": 124
+    },
+    {
+      "type": "cloud",
+      "label": "云厂商/机房",
+      "count": 112,
+      "high": 112
+    },
+    {
+      "type": "isp",
+      "label": "运营商/宽带",
+      "count": 52,
+      "high": 52
+    }
+  ],
   "nodes": [
     {
       "node_id": "core-01",
