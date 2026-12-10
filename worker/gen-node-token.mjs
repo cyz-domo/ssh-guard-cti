@@ -11,8 +11,8 @@ if (!/^[a-z0-9][a-z0-9_-]{1,31}$/.test(nodeId)) {
 
 const token = "sgcti_" + crypto.randomBytes(24).toString("base64url");
 
-console.log("=== 1) Add to Cloudflare Worker Secret NODE_TOKENS_JSON ===");
-console.log(JSON.stringify({ [nodeId]: token }, null, 2));
+console.log("=== 1) Add to Cloudflare Worker Secret NODE_TOKENS_JSON (single-line) ===");
+console.log(JSON.stringify({ [nodeId]: token }));
 console.log("");
 console.log("=== 2) Give this config to the community node (/etc/ssh-guard/report.env) ===");
 console.log(`SSH_GUARD_NODE_ID=${nodeId}`);
