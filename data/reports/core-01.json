@@ -1,0 +1,3176 @@
+{
+  "schema_version": 1,
+  "node_id": "core-01",
+  "updated_at": "2026-12-10T17:46:04Z",
+  "record_count": 288,
+  "records": [
+    {
+      "ip": "98.70.48.241",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 25,
+      "events": 11,
+      "first_day": "2026-12-11",
+      "last_day": "2026-12-11",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "220.80.223.144",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-11-17",
+      "last_day": "2026-12-11",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "193.47.62.152",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 504,
+      "events": 169,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.155.66.2",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 285,
+      "events": 129,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.14.33.254",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 194,
+      "events": 80,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.75.215",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 190,
+      "events": 78,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "218.150.184.241",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 186,
+      "events": 78,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "151.59.132.246",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 186,
+      "events": 78,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.145.8",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 186,
+      "events": 78,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.77.240.239",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 186,
+      "events": 78,
+      "first_day": "2026-11-20",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "181.79.159.2",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 174,
+      "events": 74,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "151.243.33.96",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 174,
+      "events": 74,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.144.152",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 174,
+      "events": 74,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.191.14.243",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 174,
+      "events": 74,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.147.193",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 172,
+      "events": 74,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "165.154.69.123",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 166,
+      "events": 72,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "131.255.240.10",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 166,
+      "events": 72,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "119.203.251.187",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 166,
+      "events": 72,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "38.213.66.76",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 130,
+      "events": 56,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "41.214.16.193",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 120,
+      "events": 58,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "50.84.211.204",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 118,
+      "events": 48,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "189.165.28.32",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 118,
+      "events": 48,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "27.150.188.148",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 84,
+      "events": 33,
+      "first_day": "2026-11-11",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "189.217.130.86",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 79,
+      "events": 34,
+      "first_day": "2026-12-02",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "203.83.234.180",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 42,
+      "events": 20,
+      "first_day": "2026-11-27",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "118.145.104.37",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 13,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "122.8.154.235",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 28,
+      "events": 12,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "59.103.237.123",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 26,
+      "events": 12,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "101.96.202.48",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 22,
+      "events": 8,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "113.16.199.158",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 20,
+      "events": 8,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "154.94.236.165",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-10",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "85.155.15.188",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 12,
+      "events": 6,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-10",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "81.192.46.49",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 133,
+      "events": 95,
+      "first_day": "2026-11-10",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "221.124.104.165",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 111,
+      "events": 77,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "69.5.21.196",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 110,
+      "events": 98,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "50.6.207.146",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 102,
+      "events": 82,
+      "first_day": "2026-12-01",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "102.210.148.92",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 100,
+      "events": 74,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "206.189.226.132",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 90,
+      "events": 31,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "143.198.160.211",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 80,
+      "events": 35,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "165.154.255.63",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 65,
+      "events": 63,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "197.248.207.139",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 61,
+      "events": 59,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "154.18.197.35",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 61,
+      "events": 59,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.187.8.91",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 61,
+      "events": 59,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "163.7.4.109",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 59,
+      "events": 57,
+      "first_day": "2026-11-21",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "182.253.170.14",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 57,
+      "events": 55,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "221.156.126.1",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 55,
+      "events": 53,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "165.22.11.156",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 55,
+      "events": 26,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "182.253.156.184",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 52,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "91.92.199.36",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 51,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.193.140.218",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 51,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "181.228.80.171",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 51,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "182.93.7.194",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 50,
+      "events": 49,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "85.206.68.80",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 30,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.160.246.215",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 27,
+      "events": 25,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "85.216.81.75",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 14,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "189.238.220.199",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 19,
+      "events": 17,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "124.222.37.57",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 12,
+      "first_day": "2026-12-09",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.140.222.164",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 12,
+      "events": 6,
+      "first_day": "2026-11-16",
+      "last_day": "2026-12-09",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "2.57.122.166",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 277,
+      "events": 144,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "106.75.224.165",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 108,
+      "events": 93,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "59.179.31.238",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 100,
+      "events": 42,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "124.156.205.76",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 97,
+      "events": 59,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "156.225.14.74",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 94,
+      "events": 40,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "219.77.169.219",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 89,
+      "events": 55,
+      "first_day": "2026-11-26",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "196.0.3.188",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 89,
+      "events": 39,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.90.8.86",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 83,
+      "events": 37,
+      "first_day": "2026-11-29",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "106.53.10.20",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 81,
+      "events": 79,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "14.46.87.209",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 72,
+      "events": 34,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "91.134.133.184",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 69,
+      "events": 33,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "36.66.16.233",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 64,
+      "events": 42,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.75.253.68",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-11-29",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.254.103.32",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.163.1.131",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "36.64.190.82",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "31.77.13.198",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "187.63.148.139",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "167.71.8.90",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.101.92.73",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.189.208.13",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "70.54.182.130",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-11-20",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.163.82.227",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.153.113.111",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "203.190.153.90",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "191.205.60.39",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "179.190.5.178",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.151.7",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "115.90.65.46",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "222.118.59.16",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 46,
+      "events": 20,
+      "first_day": "2026-11-21",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "35.234.136.205",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 19,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "34.203.145.185",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 42,
+      "events": 19,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.193.141.133",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 42,
+      "events": 18,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "102.88.137.145",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 42,
+      "events": 20,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.2.89.114",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 41,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "94.20.62.78",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "77.87.40.114",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "50.6.207.234",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "36.37.73.242",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "223.197.186.7",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "202.70.78.237",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "201.79.40.132",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-01",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "165.154.162.74",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-10",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "128.1.198.78",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "171.103.55.193",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 38,
+      "events": 18,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "49.51.253.62",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "37.187.100.152",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "195.178.191.5",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-11-27",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "181.234.165.42",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "162.19.252.77",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "148.113.181.204",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "131.161.249.165",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.103.78",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "108.174.156.122",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.143.10.140",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "58.229.253.119",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 14,
+      "first_day": "2026-11-28",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "4.246.204.51",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 33,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.75.54.27",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 33,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.180.16.0",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.157.226.233",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.156.235.179",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "157.230.239.31",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.244.245.254",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "24.106.43.27",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 15,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.157.200.91",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "37.202.234.167",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.214.174.245",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "213.32.19.170",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 24,
+      "events": 14,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.143.33",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 24,
+      "events": 14,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "69.6.234.27",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.128.3.201",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-11-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "163.7.9.55",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "14.177.234.46",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "197.243.14.52",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "172.214.209.153",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "171.244.39.95",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 13,
+      "first_day": "2026-11-27",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "175.155.122.208",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 20,
+      "events": 8,
+      "first_day": "2026-11-29",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.161.254.87",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 16,
+      "events": 13,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "175.6.78.102",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 16,
+      "events": 7,
+      "first_day": "2026-12-08",
+      "last_day": "2026-12-08",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "49.0.87.123",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 130,
+      "events": 72,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "102.88.137.80",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 107,
+      "events": 55,
+      "first_day": "2026-11-11",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "154.116.254.157",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 104,
+      "events": 42,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.11.10.136",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 96,
+      "events": 40,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.198.84.171",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 90,
+      "events": 42,
+      "first_day": "2026-11-20",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "156.227.238.219",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 88,
+      "events": 38,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.77.172.159",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 73,
+      "events": 51,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.174.115.18",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 67,
+      "events": 45,
+      "first_day": "2026-11-26",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.66.185.122",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 67,
+      "events": 33,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.144.212.160",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 63,
+      "events": 28,
+      "first_day": "2026-12-04",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "213.230.127.104",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 55,
+      "events": 28,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.177.147.146",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "35.237.94.18",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-01",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "175.45.204.121",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 23,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "165.154.63.99",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "141.11.50.142",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "123.58.213.128",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "107.155.15.218",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "107.150.105.153",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "179.126.181.121",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 50,
+      "events": 20,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "76.127.61.251",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-11-17",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "206.42.56.228",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "202.150.138.153",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-11-29",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "158.69.194.208",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.154.77.48",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "95.58.255.251",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 19,
+      "first_day": "2026-11-18",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.130.230.20",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 19,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.222.239.58",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 19,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.155.47.50",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 19,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "187.73.183.211",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 41,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "94.130.229.3",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.131.232.98",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "220.123.33.105",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "161.248.189.72",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.146.202",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.146.180",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.101.166",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "206.183.129.159",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 38,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "54.38.190.246",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-02",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.119.212.99",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "212.227.138.117",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "187.73.183.12",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "118.39.219.45",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "104.46.209.135",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.153.185.56",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 36,
+      "events": 17,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.23.93.9",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 36,
+      "events": 14,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "110.49.76.244",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 36,
+      "events": 17,
+      "first_day": "2026-12-01",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "197.5.145.114",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 35,
+      "events": 15,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "83.110.101.60",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.128.92.189",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "217.70.3.26",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "150.186.64.68",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "166.142.204.112",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 33,
+      "events": 16,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.167.33.101",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "27.254.192.185",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "213.154.77.61",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "206.81.14.245",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "184.168.21.211",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-11-19",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "150.136.104.48",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "113.161.149.20",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 32,
+      "events": 16,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "64.202.191.109",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "189.190.183.204",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 14,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "135.237.122.43",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 15,
+      "first_day": "2026-11-27",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.123.53.42",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 15,
+      "first_day": "2026-12-02",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "112.220.250.20",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 30,
+      "events": 12,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "91.185.75.244",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 12,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "85.214.54.31",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.68.226.87",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-02",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.78.235.78",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.167.156.43",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "175.225.155.127",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "154.125.128.234",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 22,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "129.121.143.26",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 29,
+      "events": 15,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "112.217.188.122",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 27,
+      "events": 9,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.167.195.142",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 25,
+      "events": 16,
+      "first_day": "2026-12-04",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "211.20.70.103",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 25,
+      "events": 25,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "69.6.221.18",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 24,
+      "events": 13,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "121.147.201.82",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 24,
+      "events": 14,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "41.216.178.69",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "31.179.197.26",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "101.36.127.11",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 13,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "181.127.145.146",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 22,
+      "events": 12,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "119.92.70.82",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 22,
+      "events": 8,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "157.66.47.161",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 13,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "183.91.186.36",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 19,
+      "events": 9,
+      "first_day": "2026-11-18",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "180.76.98.88",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 19,
+      "events": 9,
+      "first_day": "2026-11-19",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.101.105.169",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 19,
+      "events": 9,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "45.232.73.84",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 13,
+      "events": 11,
+      "first_day": "2026-12-07",
+      "last_day": "2026-12-07",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "52.233.193.61",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 78,
+      "events": 38,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.115.209.228",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 74,
+      "events": 60,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "178.27.90.142",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 72,
+      "events": 36,
+      "first_day": "2026-11-19",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "170.64.222.219",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 72,
+      "events": 36,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "82.200.235.132",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 69,
+      "events": 35,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "128.1.32.150",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 38,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "41.38.91.188",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 51,
+      "events": 37,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.93.61.202",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 51,
+      "events": 21,
+      "first_day": "2026-11-20",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "67.215.249.166",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-02",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "64.188.23.200",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "54.38.180.48",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-11-09",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "4.224.40.94",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "192.238.245.184",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.10.203.106",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "137.97.24.235",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 48,
+      "events": 20,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.134.9.62",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 44,
+      "events": 34,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "95.90.13.168",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "66.116.253.148",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.132.147.253",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "41.208.147.131",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "37.32.5.252",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-11-15",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "211.253.37.225",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "197.136.131.4",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "190.66.66.239",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "185.42.21.94",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "172.191.239.155",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-11-18",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "159.112.138.47",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "139.198.113.29",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-11-26",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "115.132.200.86",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 35,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "4.240.126.25",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 41,
+      "events": 27,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.158.146.185",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "220.119.37.141",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.102.98.53",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-11-19",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "177.172.24.144",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "118.107.139.224",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 40,
+      "events": 18,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "54.38.241.200",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 37,
+      "events": 17,
+      "first_day": "2026-11-26",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "88.30.19.91",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 36,
+      "events": 16,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "20.234.130.50",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 34,
+      "events": 14,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "197.225.146.23",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 24,
+      "events": 22,
+      "first_day": "2026-12-04",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "4.206.92.183",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 21,
+      "first_day": "2026-11-17",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "124.43.4.17",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 21,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.91.246.101",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 23,
+      "events": 21,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.134.184.115",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 21,
+      "events": 19,
+      "first_day": "2026-12-06",
+      "last_day": "2026-12-06",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.60.182.22",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 69,
+      "events": 43,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "200.175.61.207",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 64,
+      "events": 40,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "183.91.11.36",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 61,
+      "events": 41,
+      "first_day": "2026-11-17",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "172.96.182.111",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 61,
+      "events": 41,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.144.246.94",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 54,
+      "events": 32,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.128.232.117",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "185.143.197.45",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-11-09",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "163.7.5.228",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "125.138.175.113",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-11-29",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "124.18.182.99",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "115.68.208.117",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "103.179.95.103",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 53,
+      "events": 39,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "57.128.214.238",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 29,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.254.136.153",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 29,
+      "first_day": "2026-11-25",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "43.167.161.123",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 29,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "135.235.138.43",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 43,
+      "events": 29,
+      "first_day": "2026-12-01",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "51.81.222.157",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 31,
+      "events": 17,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "14.103.117.97",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 20,
+      "events": 7,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "117.72.30.31",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 13,
+      "events": 11,
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-05",
+      "reported_at": "2026-12-10T17:46:04Z"
+    },
+    {
+      "ip": "154.125.160.182",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 45,
+      "events": 47,
+      "first_day": "2026-12-04",
+      "last_day": "2026-12-04",
+      "reported_at": "2026-12-10T17:46:04Z"
+    }
+  ]
+}

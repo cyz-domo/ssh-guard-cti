@@ -1,0 +1,31 @@
+# Never-List: IPs and CIDRs that MUST NEVER appear in any published blocklist.
+# Anti-poisoning safeguard for well-known public DNS, infrastructure, and test ranges.
+# Private/loopback/link-local/documentation ranges are additionally rejected via ipaddress.is_global.
+
+# Public DNS Resolvers
+1.1.1.1/32
+1.0.0.1/32
+8.8.8.8/32
+8.8.4.4/32
+9.9.9.9/32
+149.112.112.112/32
+208.67.222.222/32
+208.67.220.220/32
+114.114.114.114/32
+114.114.115.115/32
+223.5.5.5/32
+223.6.6.6/32
+119.29.29.29/32
+180.76.76.76/32
+2606:4700:4700::1111/128
+2606:4700:4700::1001/128
+2001:4860:4860::8888/128
+2001:4860:4860::8844/128
+2620:fe::fe/128
+2400:3200::1/128
+2400:3200:baba::1/128
+
+# Major CDN / Core Infrastructure Anycast Ranges (sample core edges)
+1.1.1.0/24
+8.8.8.0/24
+8.8.4.0/24

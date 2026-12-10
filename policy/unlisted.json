@@ -1,0 +1,4 @@
+{
+  "description": "IPs removed via verified community false-positive appeals. Entries with expires_at=null are permanently protected.",
+  "entries": []
+}

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSH Guard CTI · 社区自治 SSH 攻击 IP 黑库</title>
+<meta name="description" content="Open, community-driven SSH attacker IP blocklist with anti-poisoning consensus, TTL aging, GeoIP/ASN analytics, and machine-readable feeds.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6l8-4z"></path>
+          <circle cx="12" cy="11" r="3"></circle>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-row">
+          <h1>SSH Guard CTI</h1>
+          <span class="pill-tag">社区自治黑库</span>
+        </div>
+        <div class="brand-sub" id="updated-label">由 GitHub Actions 自动聚合与公示 · 零商业绑定 · MIT 开源</div>
+      </div>
+    </div>
+
+    <nav class="top-actions">
+      <a class="btn btn-primary" href="#feeds">订阅与导出</a>
+      <a class="btn btn-subtle" href="https://github.com/cyz-domo/ssh-guard-cti/issues/new?template=node-onboarding.yml" target="_blank" rel="noopener noreferrer">接入节点</a>
+      <a class="btn btn-danger-soft" href="https://github.com/cyz-domo/ssh-guard-cti/issues/new?template=false-positive.yml" target="_blank" rel="noopener noreferrer">误报申诉</a>
+      <a class="btn btn-subtle" href="https://github.com/cyz-domo/ssh-guard-cti" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <button id="theme-btn" class="btn btn-icon" type="button" aria-label="切换主题" title="切换深色/浅色主题">◐</button>
+    </nav>
+  </header>
+
+  <div id="error" class="error-banner hidden" role="alert"></div>
+
+  <section class="kpi-grid" aria-label="黑库核心指标">
+    <button class="kpi tone-red" type="button" data-tier-jump="high">
+      <div class="kpi-k"><i class="dot"></i>高置信黑库</div>
+      <div class="kpi-v" id="k-high">–</div>
+      <div class="kpi-s" id="k-high-sub">推荐直接订阅防护</div>
+    </button>
+    <button class="kpi tone-amber" type="button" data-tier-jump="watch">
+      <div class="kpi-k"><i class="dot"></i>社区观察池</div>
+      <div class="kpi-v" id="k-watch">–</div>
+      <div class="kpi-s">等待多节点交叉共识</div>
+    </button>
+    <button class="kpi tone-blue" type="button" data-tier-jump="all">
+      <div class="kpi-k"><i class="dot"></i>活跃公示总数</div>
+      <div class="kpi-v" id="k-total">–</div>
+      <div class="kpi-s" id="k-proto-sub">IPv4 / IPv6 双栈</div>
+    </button>
+    <a class="kpi tone-green" href="#governance">
+      <div class="kpi-k"><i class="dot"></i>贡献感知节点</div>
+      <div class="kpi-v" id="k-nodes">–</div>
+      <div class="kpi-s" id="k-nodes-sub">脱敏摘要上报</div>
+    </a>
+    <a class="kpi tone-purple" href="#governance">
+      <div class="kpi-k"><i class="dot"></i>自动淘汰周期</div>
+      <div class="kpi-v" id="k-ttl">–</div>
+      <div class="kpi-s" id="k-policy-sub">无新上报自动移出</div>
+    </a>
+  </section>
+
+  <section class="bento">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>近 14 天攻击源活跃趋势</h2>
+        <span class="hint">按 UTC 日期统计每日活跃上报 IP 数</span>
+      </div>
+      <div id="chart-wrap" class="chart-wrap"><div class="loading">加载中…</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>命中场景 & 供应商类型</h2>
+        <span class="hint">点击任意项联动筛选下方黑库</span>
+      </div>
+      <div class="panel-pad">
+        <div class="sub-label">攻击行为场景</div>
+        <div id="scenario-pills" class="stat-pills"></div>
+        <div class="sub-label">来源供应商分类</div>
+        <div id="provider-pills" class="stat-pills"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bento">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Top 来源国家 / 地区</h2>
+        <span class="hint">点击国家筛选公示黑库</span>
+      </div>
+      <div id="country-list" class="rank-list"><div class="loading">加载中…</div></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Top 来源供应商 / ASN</h2>
+        <span class="hint">点击 ASN 筛选公示黑库</span>
+      </div>
+      <div id="asn-list" class="rank-list"><div class="loading">加载中…</div></div>
+    </div>
+  </section>
+
+  <!-- Public Blocklist Explorer -->
+  <section class="panel section-gap" id="explorer">
+    <div class="panel-head">
+      <div class="head-left">
+        <h2>公开攻击 IP 黑库检索与公示</h2>
+        <span class="hint">点击任意行查看溯源详情、封禁命令与误报申诉入口</span>
+      </div>
+      <div class="head-actions">
+        <button id="export-txt" class="btn btn-subtle" type="button">导出筛选 TXT</button>
+        <button id="export-csv" class="btn btn-subtle" type="button">导出筛选 CSV</button>
+        <button id="copy-ips" class="btn btn-primary" type="button">复制筛选 IP</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <form id="search-form" class="lookup-form" novalidate>
+        <input id="q" class="input" type="search" placeholder="输入 IP、国家/城市、AS号或供应商检索…" autocomplete="off" spellcheck="false">
+        <button class="btn btn-primary" type="submit">检索</button>
+        <button id="reset-btn" class="btn btn-subtle" type="button">重置</button>
+      </form>
+
+      <div class="chips" id="tier-chips">
+        <button class="chip active" type="button" data-tier="all">全部 <span class="n" id="n-all"></span></button>
+        <button class="chip" type="button" data-tier="high">高置信黑库 <span class="n" id="n-high"></span></button>
+        <button class="chip" type="button" data-tier="watch">社区观察池 <span class="n" id="n-watch"></span></button>
+      </div>
+
+      <div class="controls">
+        <select id="family-sel" aria-label="地址族">
+          <option value="all">IPv4 + IPv6</option>
+          <option value="4">仅 IPv4</option>
+          <option value="6">仅 IPv6</option>
+        </select>
+        <select id="sort-sel" aria-label="排序">
+          <option value="conf">按置信度</option>
+          <option value="score">按风险分</option>
+          <option value="last">按最近上报</option>
+          <option value="ip">按 IP 排序</option>
+        </select>
+        <span class="muted num" id="res-count">0 条</span>
+      </div>
+    </div>
+
+    <div id="ctx-bar" class="ctx-bar hidden"></div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>攻击 IP</th>
+            <th>分级 / 置信度</th>
+            <th>归属 / 供应商</th>
+            <th>命中场景</th>
+            <th>节点 / 风险</th>
+            <th>最近上报</th>
+            <th>自动过期</th>
+            <th class="col-op">操作</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"><tr><td colspan="8"><div class="loading">正在加载社区黑库…</div></td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="pager">
+      <div class="muted num" id="page-info"></div>
+      <div class="pages">
+        <button id="prev-btn" class="btn btn-subtle" type="button">上一页</button>
+        <span class="muted num" id="page-num">1 / 1</span>
+        <button id="next-btn" class="btn btn-subtle" type="button">下一页</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Machine-Readable Feeds & Exports -->
+  <section class="panel section-gap" id="feeds">
+    <div class="panel-head">
+      <h2>机器订阅与数据导出（CDN 直连）</h2>
+      <span class="hint">可直接接入 ssh-guard、fail2ban、nftables、Nginx、CrowdSec 或 SIEM</span>
+    </div>
+    <div id="feeds-grid" class="feeds-grid"></div>
+    <div class="usage-box">
+      <div class="sub-label">一行命令拉取高置信黑库</div>
+      <div class="cmd-row">
+        <code id="curl-snippet">curl -fsSL https://cyz-domo.github.io/ssh-guard-cti/feeds/high-confidence.txt | grep -v '^#'</code>
+        <button id="copy-curl" class="mini-btn" type="button">复制</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Governance & Nodes -->
+  <section class="bento section-gap" id="governance">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>社区自治与防投毒规则</h2>
+        <span class="hint">全部策略文件开源透明，接受社区审计</span>
+      </div>
+      <div class="panel-pad gov-text">
+        <ul>
+          <li><b>分级共识防投毒</b>：认证核心节点高危命中，或 ≥ <span id="g-quorum">2</span> 个独立社区节点共同命中，方可进入 <code>high-confidence</code> 高置信黑库；单社区节点上报仅入观察池。</li>
+          <li><b>强保护 Never-List</b>：硬编码剔除私网、回环、公共 DNS（1.1.1.1 / 8.8.8.8 / 223.5.5.5 等）及申诉豁免名单，防止恶意投毒影响正常基础设施。</li>
+          <li><b>滑动 TTL 自动淘汰</b>：超过 <span id="g-ttl">14</span> 天无新攻击上报的 IP 自动过期移出，避免动态宽带 IP 换主后造成长期误伤。</li>
+          <li><b>零隐私脱敏上报</b>：节点仅上报攻击者公网 IP、命中场景 ID、粗粒度计数与日期，绝不收集任何服务器主机名、真实 IP 或登录用户名。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>活跃贡献节点公示</h2>
+        <span class="hint">匿名编号展示 · 欢迎更多节点加入</span>
+      </div>
+      <div id="nodes-list" class="nodes-list"><div class="loading">加载中…</div></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>SSH Guard CTI · 开源社区自治 SSH 威胁情报库 · MIT License</span>
+    <span>由 <a href="https://github.com/cyz-domo/ssh-guard" target="_blank" rel="noopener noreferrer">ssh-guard</a> 驱动</span>
+  </footer>
+</div>
+
+<!-- Detail Drawer -->
+<div id="overlay" class="overlay"></div>
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <h3 id="d-ip" class="mono">—</h3>
+      <div id="d-badges" class="badges"></div>
+    </div>
+    <button id="drawer-close" class="close-x" type="button" aria-label="关闭">×</button>
+  </div>
+  <div class="drawer-body">
+    <div id="d-stats" class="d-grid"></div>
+    <div id="d-kv" class="kv"></div>
+    <div class="sub-label">命中场景</div>
+    <div id="d-scenarios" class="badges"></div>
+    <div class="sub-label">快速封禁命令</div>
+    <div class="cmd-row"><code id="d-f2b"></code><button id="d-copy-f2b" class="mini-btn" type="button">复制</button></div>
+    <div class="cmd-row"><code id="d-ipt"></code><button id="d-copy-ipt" class="mini-btn" type="button">复制</button></div>
+    <div class="sub-label">外部威胁情报交叉核验</div>
+    <div id="d-ext" class="ext-links"></div>
+    <div class="drawer-foot-cta">
+      <a id="d-appeal" class="btn btn-danger-soft" href="#" target="_blank" rel="noopener noreferrer">认为此 IP 为误报？提交申诉移出 ↗</a>
+    </div>
+  </div>
+</aside>
+
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>

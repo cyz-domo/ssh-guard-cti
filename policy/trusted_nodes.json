@@ -1,0 +1,17 @@
+{
+  "ttl_days": 14,
+  "community_quorum": 2,
+  "core_min_score": 15,
+  "core_direct_scenarios": [
+    "ssh-repeat-offender",
+    "ssh-brute-force",
+    "ssh-slow-brute-force"
+  ],
+  "nodes": {
+    "core-01": {
+      "tier": "core",
+      "region": "Asia-Pacific",
+      "description": "Primary verified SSH Guard honeypot / edge sensor"
+    }
+  }
+}

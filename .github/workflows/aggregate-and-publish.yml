@@ -1,0 +1,85 @@
+name: Aggregate Feeds & Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/reports/**"
+      - "policy/**"
+      - "scripts/**"
+      - "site/index.html"
+      - "site/style.css"
+      - "site/app.js"
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: cti-publish
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install maxminddb
+        run: pip install --quiet maxminddb
+
+      - name: Download GeoLite2 City & ASN MMDB (with DB-IP fallback)
+        run: |
+          mkdir -p /tmp/mmdb
+          YM=$(date -u +%Y-%m)
+          curl -fsSL -m 90 -o /tmp/mmdb/city.mmdb \
+            https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-City.mmdb \
+            || (curl -fsSL -m 90 "https://download.db-ip.com/free/dbip-city-lite-${YM}.mmdb.gz" | gunzip > /tmp/mmdb/city.mmdb) \
+            || true
+          curl -fsSL -m 90 -o /tmp/mmdb/asn.mmdb \
+            https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-ASN.mmdb \
+            || (curl -fsSL -m 90 "https://download.db-ip.com/free/dbip-asn-lite-${YM}.mmdb.gz" | gunzip > /tmp/mmdb/asn.mmdb) \
+            || true
+
+      - name: Aggregate reports and generate feeds & site data
+        run: |
+          python3 scripts/aggregate.py \
+            --city-mmdb /tmp/mmdb/city.mmdb \
+            --asn-mmdb /tmp/mmdb/asn.mmdb
+
+      - name: Commit refreshed feeds to repository (so raw GitHub URLs stay fresh)
+        run: |
+          git config user.name "ssh-guard-cti-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/feeds/ site/data/
+          if git diff --cached --quiet; then
+            echo "Feeds unchanged."
+            exit 0
+          fi
+          git commit -m "chore(feeds): refresh aggregated blocklists and stats [skip ci]"
+          git push origin main
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

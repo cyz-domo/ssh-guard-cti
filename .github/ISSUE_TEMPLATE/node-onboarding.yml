@@ -1,0 +1,27 @@
+name: 节点接入申请 / Community Sensor Node Onboarding
+description: 申请成为社区攻击情报贡献节点 / Apply to contribute sanitized SSH attack signals
+title: "[Node] "
+labels: ["node-onboarding"]
+body:
+  - type: input
+    id: node_id
+    attributes:
+      label: 期望匿名节点 ID / Desired Node ID
+      description: 仅小写字母、数字、连字符（如 node-hk-01），请勿暴露真实主机名或域名
+      placeholder: "community-01"
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: 所在大区 / Approximate Region
+      placeholder: "Asia-Pacific / Europe / North America"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 部署说明 / Deployment Info
+      description: 简述 ssh-guard 部署情况（是否长期在线、是否已配置正确白名单）。
+    validations:
+      required: true
