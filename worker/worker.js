@@ -266,14 +266,25 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
     return jsonRes({ error: "no valid global attacker records after sanitization", dropped }, 400);
   }
 
-  if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) {
+  const ghToken = String(env.GITHUB_TOKEN || "")
+    .trim()
+    .replace(/^Bearer\s+/i, "")
+    .replace(/^["']|["']$/g, "");
+  const ghRepo = String(env.GITHUB_REPO || "").trim();
+  if (!ghToken || !ghRepo) {
     return jsonRes({ error: "gateway missing GITHUB_TOKEN or GITHUB_REPO" }, 500);
   }
+  if (/[\s=]/.test(ghToken)) {
+    return jsonRes(
+      { error: "GITHUB_TOKEN secret format invalid (contains whitespace or '='); re-set with raw github_pat_..." },
+      500
+    );
+  }
 
-  const dispatchRes = await fetchImpl(`https://api.github.com/repos/${env.GITHUB_REPO}/dispatches`, {
+  const dispatchRes = await fetchImpl(`https://api.github.com/repos/${ghRepo}/dispatches`, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Authorization: `Bearer ${ghToken}`,
       Accept: "application/vnd.github+json",
       "User-Agent": "ssh-guard-cti-gateway/1.1",
       "Content-Type": "application/json",
