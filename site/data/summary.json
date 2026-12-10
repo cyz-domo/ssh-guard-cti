@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:46:46Z",
+  "generated_at": "2026-12-10T18:21:12Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -13,7 +13,7 @@
     "watch": 0,
     "ipv4": 288,
     "ipv6": 0,
-    "nodes": 1,
+    "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
     "expired_pruned": 0
@@ -22,7 +22,7 @@
     {
       "id": "ssh-brute-force",
       "title": "SSH 暴力破解",
-      "count": 0
+      "count": 2
     },
     {
       "id": "ssh-slow-brute-force",
@@ -32,7 +32,7 @@
     {
       "id": "ssh-user-enumeration",
       "title": "用户名枚举",
-      "count": 0
+      "count": 1
     },
     {
       "id": "ssh-preauth-probe",
@@ -120,7 +120,7 @@
     {
       "date": "2026-12-08",
       "label": "12-08",
-      "active": 79,
+      "active": 78,
       "new": 57
     },
     {
@@ -132,7 +132,7 @@
     {
       "date": "2026-12-10",
       "label": "12-10",
-      "active": 30,
+      "active": 28,
       "new": 22
     }
   ],
@@ -372,10 +372,17 @@
   ],
   "nodes": [
     {
+      "node_id": "community-02",
+      "tier": "community",
+      "region": "Community",
+      "updated_at": "2026-12-10T18:20:53Z",
+      "active_ips": 3
+    },
+    {
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-10T17:46:04Z",
+      "updated_at": "2026-12-10T18:02:14Z",
       "active_ips": 288
     }
   ]

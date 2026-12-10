@@ -1,7 +1,7 @@
 ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,city,asn,org,provider_type,first_day,last_day,expires_day
-193.47.62.152,4,high,82,1,ssh-repeat-offender,504,169,BG,保加利亚,,216014,BestDC Limited,other,2026-11-30,2026-12-10,2026-12-24
-200.155.66.2,4,high,78,1,ssh-repeat-offender,285,129,BR,巴西,圣保罗,15830,Equinix (EMEA) Acquisition Enterprises B.V.,cloud,2026-12-05,2026-12-10,2026-12-24
-2.57.122.166,4,high,78,1,ssh-repeat-offender,277,144,RO,罗马尼亚,,47890,Unmanaged Ltd,other,2026-12-07,2026-12-08,2026-12-22
+193.47.62.152,4,high,94,2,ssh-brute-force;ssh-repeat-offender,504,204,BG,保加利亚,,216014,BestDC Limited,other,2026-11-30,2026-12-11,2026-12-25
+200.155.66.2,4,high,90,2,ssh-brute-force;ssh-repeat-offender,285,151,BR,巴西,圣保罗,15830,Equinix (EMEA) Acquisition Enterprises B.V.,cloud,2026-12-05,2026-12-11,2026-12-25
+2.57.122.166,4,high,90,2,ssh-repeat-offender;ssh-user-enumeration,277,162,RO,罗马尼亚,,47890,Unmanaged Ltd,other,2026-12-07,2026-12-11,2026-12-25
 103.14.33.254,4,high,74,1,ssh-repeat-offender,194,80,SG,新加坡,,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,cloud,2026-12-10,2026-12-10,2026-12-24
 129.121.75.215,4,high,74,1,ssh-repeat-offender,190,78,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-10,2026-12-10,2026-12-24
 218.150.184.241,4,high,74,1,ssh-repeat-offender,186,78,KR,韩国,Cheongyang-gun,4766,Korea Telecom,isp,2026-12-10,2026-12-10,2026-12-24
