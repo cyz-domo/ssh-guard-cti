@@ -285,11 +285,16 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
 175.6.78.102,4,high,67,1,ssh-repeat-offender,16,7,CN,中国,,63835,"No.293,Wanbao Avenue",other,2026-12-08,2026-12-08,2026-12-22
 50.6.205.232,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
+50.6.195.83,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 45.116.78.92,4,high,67,1,ssh-repeat-offender,14,6,HK,香港,,133731,Cloudie Limited,other,2026-11-21,2026-12-11,2026-12-25
+221.132.21.185,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
 220.80.223.144,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,Gwangyang,4766,Korea Telecom,isp,2026-11-17,2026-12-11,2026-12-25
 175.200.68.27,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,蔚山,4766,Korea Telecom,isp,2026-12-11,2026-12-11,2026-12-25
+168.119.158.42,4,high,67,1,ssh-repeat-offender,14,6,DE,德国,Falkenstein,24940,Hetzner Online GmbH,cloud,2026-12-11,2026-12-11,2026-12-25
 150.241.77.28,4,high,67,1,ssh-repeat-offender,14,6,US,美国,,210546,Chsl One Ltd,other,2026-12-02,2026-12-11,2026-12-25
+14.172.64.152,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
 122.160.221.219,4,high,67,1,ssh-repeat-offender,14,6,IN,印度,,24560,"Bharti Airtel Ltd., Telemedia Services",isp,2026-11-29,2026-12-11,2026-12-25
+104.207.64.134,4,high,67,1,ssh-repeat-offender,14,6,SG,新加坡,新加坡,22612,"Namecheap, Inc.",other,2026-12-11,2026-12-11,2026-12-25
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
 124.222.37.57,4,high,67,1,ssh-repeat-offender,14,12,CN,中国,上海,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-09,2026-12-09,2026-12-23

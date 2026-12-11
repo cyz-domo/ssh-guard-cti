@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:12:53Z",
+  "generated_at": "2026-12-11T12:27:41Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 298,
-    "high": 298,
+    "total": 303,
+    "high": 303,
     "watch": 0,
-    "ipv4": 298,
+    "ipv4": 303,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 298
+      "count": 303
     }
   ],
   "daily": [
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-11",
       "label": "12-11",
-      "active": 15,
-      "new": 5
+      "active": 20,
+      "new": 10
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 44,
-      "high": 44
+      "count": 45,
+      "high": 45
     },
     {
       "cc": "BR",
@@ -182,8 +182,14 @@
     {
       "cc": "SG",
       "country": "新加坡",
-      "count": 14,
-      "high": 14
+      "count": 15,
+      "high": 15
+    },
+    {
+      "cc": "VN",
+      "country": "越南",
+      "count": 12,
+      "high": 12
     },
     {
       "cc": "FR",
@@ -192,26 +198,20 @@
       "high": 12
     },
     {
-      "cc": "VN",
-      "country": "越南",
-      "count": 10,
-      "high": 10
-    },
-    {
       "cc": "JP",
       "country": "日本",
       "count": 10,
       "high": 10
     },
     {
-      "cc": "CO",
-      "country": "哥伦比亚",
-      "count": 7,
-      "high": 7
-    },
-    {
       "cc": "DE",
       "country": "德国",
+      "count": 8,
+      "high": 8
+    },
+    {
+      "cc": "CO",
+      "country": "哥伦比亚",
       "count": 7,
       "high": 7
     },
@@ -242,8 +242,8 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 20,
-      "high": 20
+      "count": 21,
+      "high": 21
     },
     {
       "num": 8075,
@@ -302,6 +302,14 @@
       "high": 5
     },
     {
+      "num": 45899,
+      "org": "VNPT Corp",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 4,
+      "high": 4
+    },
+    {
       "num": 8151,
       "org": "UNINET",
       "type": "other",
@@ -340,34 +348,26 @@
       "type_label": "其他网络",
       "count": 2,
       "high": 2
-    },
-    {
-      "num": 4811,
-      "org": "China Telecom (Group)",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 2,
-      "high": 2
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 130,
-      "high": 130
+      "count": 131,
+      "high": 131
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 113,
-      "high": 113
+      "count": 115,
+      "high": 115
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 55,
-      "high": 55
+      "count": 57,
+      "high": 57
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-11T06:27:45Z",
-      "active_ips": 298
+      "updated_at": "2026-12-11T12:27:22Z",
+      "active_ips": 303
     }
   ]
 }
