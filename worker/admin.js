@@ -123,7 +123,12 @@ export async function handleAdminRoute(request, env, fetchImpl = fetch) {
   const url = new URL(request.url);
   const path = url.pathname;
 
-  // Verify Cloudflare Zero Trust Access JWT on EVERY /admin* route
+  // Normalize /admin -> /admin/ so Access policies set on /admin/ or /admin/* always match
+  if (request.method === "GET" && path === "/admin") {
+    return Response.redirect(url.origin + "/admin/", 302);
+  }
+
+  // Verify Cloudflare Zero Trust Access JWT on EVERY /admin/* route
   const auth = await verifyCfAccessJwt(request, env, fetchImpl);
   if (!auth.ok) {
     if (path.startsWith("/admin/api/")) {
