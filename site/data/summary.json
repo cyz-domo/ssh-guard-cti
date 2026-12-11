@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:27:41Z",
+  "generated_at": "2026-12-11T15:32:16Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 303,
-    "high": 303,
+    "total": 304,
+    "high": 304,
     "watch": 0,
-    "ipv4": 303,
+    "ipv4": 304,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 303
+      "count": 304
     }
   ],
   "daily": [
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-11",
       "label": "12-11",
-      "active": 20,
-      "new": 10
+      "active": 21,
+      "new": 11
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 45,
-      "high": 45
+      "count": 46,
+      "high": 46
     },
     {
       "cc": "BR",
@@ -230,20 +230,20 @@
   ],
   "top_asns": [
     {
-      "num": 132203,
-      "org": "Tencent Building, Kejizhongyi Avenue",
+      "num": 31898,
+      "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
       "count": 22,
       "high": 22
     },
     {
-      "num": 31898,
-      "org": "Oracle Corporation",
+      "num": 132203,
+      "org": "Tencent Building, Kejizhongyi Avenue",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 21,
-      "high": 21
+      "count": 22,
+      "high": 22
     },
     {
       "num": 8075,
@@ -360,8 +360,8 @@
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 115,
-      "high": 115
+      "count": 116,
+      "high": 116
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-11T12:27:22Z",
-      "active_ips": 303
+      "updated_at": "2026-12-11T15:31:53Z",
+      "active_ips": 304
     }
   ]
 }

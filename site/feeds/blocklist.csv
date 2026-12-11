@@ -285,6 +285,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
 175.6.78.102,4,high,67,1,ssh-repeat-offender,16,7,CN,中国,,63835,"No.293,Wanbao Avenue",other,2026-12-08,2026-12-08,2026-12-22
 50.6.205.232,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
+50.6.202.250,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 50.6.195.83,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 45.116.78.92,4,high,67,1,ssh-repeat-offender,14,6,HK,香港,,133731,Cloudie Limited,other,2026-11-21,2026-12-11,2026-12-25
 221.132.21.185,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
