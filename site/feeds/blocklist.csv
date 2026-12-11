@@ -255,6 +255,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 121.147.201.82,4,high,67,1,ssh-repeat-offender,24,14,KR,韩国,Yeonggwang-gun,4766,Korea Telecom,isp,2026-12-07,2026-12-07,2026-12-21
 197.225.146.23,4,high,67,1,ssh-repeat-offender,24,22,MU,毛里求斯,Rose Hill,23889,Mauritius Telecom Ltd,isp,2026-12-04,2026-12-06,2026-12-20
 223.223.199.221,4,high,67,1,ssh-repeat-offender,23,11,CN,中国,,4847,China Networks Inter-Exchange,other,2026-11-30,2026-12-11,2026-12-25
+122.15.129.26,4,high,67,1,ssh-repeat-offender,23,11,IN,印度,金奈,55410,Vodafone Idea Ltd,isp,2026-12-11,2026-12-11,2026-12-25
 69.6.234.27,4,high,67,1,ssh-repeat-offender,23,13,CO,哥伦比亚,波哥大,31898,Oracle Corporation,cloud,2026-12-08,2026-12-08,2026-12-22
 43.128.3.201,4,high,67,1,ssh-repeat-offender,23,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-11-08,2026-12-08,2026-12-22
 163.7.9.55,4,high,67,1,ssh-repeat-offender,23,13,ID,印度尼西亚,Yogyakarta,150436,Byteplus Pte. Ltd.,other,2026-12-08,2026-12-08,2026-12-22
@@ -265,6 +266,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 4.206.92.183,4,high,67,1,ssh-repeat-offender,23,21,CA,加拿大,多伦多,8075,Microsoft Corporation,cloud,2026-11-17,2026-12-06,2026-12-20
 124.43.4.17,4,high,67,1,ssh-repeat-offender,23,21,LK,斯里兰卡,可伦坡,9329,Sri Lanka Telecom Internet,isp,2026-12-06,2026-12-06,2026-12-20
 103.91.246.101,4,high,67,1,ssh-repeat-offender,23,21,IN,印度,,140641,YOTTA NETWORK SERVICES PRIVATE LIMITED,other,2026-12-06,2026-12-06,2026-12-20
+125.78.32.226,4,high,67,1,ssh-repeat-offender,22,7,CN,中国,,4134,Chinanet,isp,2026-11-25,2026-12-11,2026-12-25
 101.96.202.48,4,high,67,1,ssh-repeat-offender,22,8,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-10,2026-12-10,2026-12-24
 181.127.145.146,4,high,67,1,ssh-repeat-offender,22,12,PY,巴拉圭,圣洛伦索,23201,Telecel S.A.,other,2026-12-06,2026-12-07,2026-12-21
 119.92.70.82,4,high,67,1,ssh-repeat-offender,22,8,PH,菲律宾,Magalang,9299,Philippine Long Distance Telephone Company,other,2026-12-07,2026-12-07,2026-12-21
@@ -274,6 +276,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 171.244.39.95,4,high,67,1,ssh-repeat-offender,21,13,VN,越南,,7552,Viettel Group,isp,2026-11-27,2026-12-08,2026-12-22
 157.66.47.161,4,high,67,1,ssh-repeat-offender,21,13,VN,越南,,151917,Jupiter Media Joint Stock Company,other,2026-12-07,2026-12-07,2026-12-21
 43.134.184.115,4,high,67,1,ssh-repeat-offender,21,19,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-06,2026-12-06,2026-12-20
+118.99.124.243,4,high,67,1,ssh-repeat-offender,20,8,ID,印度尼西亚,West Jakarta,17451,BIZNET NETWORKS,other,2026-12-11,2026-12-11,2026-12-25
 113.16.199.158,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,137693,"CHINATELECOM Guangxi Nanning IDC networkdescr: Nanning , Guangxi Province, P.R.China.",isp,2026-12-10,2026-12-10,2026-12-24
 175.155.122.208,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,4837,CHINA UNICOM China169 Backbone,isp,2026-11-29,2026-12-08,2026-12-22
 14.103.117.97,4,high,67,1,ssh-repeat-offender,20,7,CN,中国,,4811,China Telecom (Group),isp,2026-12-05,2026-12-05,2026-12-19
@@ -282,19 +285,28 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 180.76.98.88,4,high,67,1,ssh-repeat-offender,19,9,CN,中国,,38365,"Beijing Baidu Netcom Science and Technology Co., Ltd.",other,2026-11-19,2026-12-07,2026-12-21
 177.101.105.169,4,high,67,1,ssh-repeat-offender,19,9,BR,巴西,布卢梅瑙,28343,UNIFIQUE TELECOMUNICACOES S/A,other,2026-12-07,2026-12-07,2026-12-21
 14.103.117.88,4,high,67,1,ssh-repeat-offender,18,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-28,2026-12-11,2026-12-25
+101.33.231.146,4,high,67,1,ssh-repeat-offender,18,7,CN,中国,广州市,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-11,2026-12-11,2026-12-25
+46.100.248.130,4,high,67,1,ssh-repeat-offender,17,8,IR,伊朗,,58224,Iran Telecommunication Company PJS,other,2026-11-19,2026-12-11,2026-12-25
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
 175.6.78.102,4,high,67,1,ssh-repeat-offender,16,7,CN,中国,,63835,"No.293,Wanbao Avenue",other,2026-12-08,2026-12-08,2026-12-22
+69.181.53.193,4,high,67,1,ssh-repeat-offender,14,6,US,美国,联合市,7922,"Comcast Cable Communications, LLC",isp,2026-12-11,2026-12-11,2026-12-25
+50.6.207.12,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 50.6.205.232,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
+50.6.205.177,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-11-29,2026-12-11,2026-12-25
 50.6.202.250,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 50.6.195.83,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 45.116.78.92,4,high,67,1,ssh-repeat-offender,14,6,HK,香港,,133731,Cloudie Limited,other,2026-11-21,2026-12-11,2026-12-25
+43.167.253.83,4,high,67,1,ssh-repeat-offender,14,6,JP,日本,东京,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-11,2026-12-11,2026-12-25
+35.210.61.208,4,high,67,1,ssh-repeat-offender,14,6,BE,比利时,布鲁塞尔,15169,Google LLC,cloud,2026-11-29,2026-12-11,2026-12-25
 221.132.21.185,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
 220.80.223.144,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,Gwangyang,4766,Korea Telecom,isp,2026-11-17,2026-12-11,2026-12-25
 175.200.68.27,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,蔚山,4766,Korea Telecom,isp,2026-12-11,2026-12-11,2026-12-25
 168.119.158.42,4,high,67,1,ssh-repeat-offender,14,6,DE,德国,Falkenstein,24940,Hetzner Online GmbH,cloud,2026-12-11,2026-12-11,2026-12-25
 150.241.77.28,4,high,67,1,ssh-repeat-offender,14,6,US,美国,,210546,Chsl One Ltd,other,2026-12-02,2026-12-11,2026-12-25
+147.50.103.212,4,high,67,1,ssh-repeat-offender,14,6,TH,泰国,,45458,SBN-ISP/AWN-ISP and SBN-NIX/AWN-NIX,isp,2026-11-17,2026-12-11,2026-12-25
 14.172.64.152,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
 122.160.221.219,4,high,67,1,ssh-repeat-offender,14,6,IN,印度,,24560,"Bharti Airtel Ltd., Telemedia Services",isp,2026-11-29,2026-12-11,2026-12-25
+113.161.222.150,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,芹苴市,45899,VNPT Corp,isp,2026-12-11,2026-12-11,2026-12-25
 104.207.64.134,4,high,67,1,ssh-repeat-offender,14,6,SG,新加坡,新加坡,22612,"Namecheap, Inc.",other,2026-12-11,2026-12-11,2026-12-25
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
