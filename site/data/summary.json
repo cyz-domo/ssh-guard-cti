@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:30:48Z",
+  "generated_at": "2026-12-11T00:28:09Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 288,
-    "high": 288,
+    "total": 297,
+    "high": 297,
     "watch": 0,
-    "ipv4": 288,
+    "ipv4": 297,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,33 +47,27 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 288
+      "count": 297
     }
   ],
   "daily": [
     {
-      "date": "2026-11-27",
-      "label": "11-27",
-      "active": 0,
-      "new": 4
-    },
-    {
       "date": "2026-11-28",
       "label": "11-28",
       "active": 0,
-      "new": 1
+      "new": 2
     },
     {
       "date": "2026-11-29",
       "label": "11-29",
       "active": 0,
-      "new": 5
+      "new": 6
     },
     {
       "date": "2026-11-30",
       "label": "11-30",
       "active": 0,
-      "new": 8
+      "new": 9
     },
     {
       "date": "2026-12-01",
@@ -85,7 +79,7 @@
       "date": "2026-12-02",
       "label": "12-02",
       "active": 0,
-      "new": 5
+      "new": 6
     },
     {
       "date": "2026-12-03",
@@ -109,7 +103,7 @@
       "date": "2026-12-06",
       "label": "12-06",
       "active": 43,
-      "new": 32
+      "new": 33
     },
     {
       "date": "2026-12-07",
@@ -134,14 +128,20 @@
       "label": "12-10",
       "active": 28,
       "new": 22
+    },
+    {
+      "date": "2026-12-11",
+      "label": "12-11",
+      "active": 14,
+      "new": 4
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 42,
-      "high": 42
+      "count": 44,
+      "high": 44
     },
     {
       "cc": "BR",
@@ -152,8 +152,8 @@
     {
       "cc": "KR",
       "country": "韩国",
-      "count": 20,
-      "high": 20
+      "count": 21,
+      "high": 21
     },
     {
       "cc": "ID",
@@ -164,24 +164,24 @@
     {
       "cc": "HK",
       "country": "香港",
+      "count": 17,
+      "high": 17
+    },
+    {
+      "cc": "CN",
+      "country": "中国",
       "count": 16,
       "high": 16
     },
     {
       "cc": "IN",
       "country": "印度",
-      "count": 14,
-      "high": 14
+      "count": 15,
+      "high": 15
     },
     {
       "cc": "SG",
       "country": "新加坡",
-      "count": 14,
-      "high": 14
-    },
-    {
-      "cc": "CN",
-      "country": "中国",
       "count": 14,
       "high": 14
     },
@@ -192,16 +192,16 @@
       "high": 12
     },
     {
-      "cc": "JP",
-      "country": "日本",
+      "cc": "VN",
+      "country": "越南",
       "count": 10,
       "high": 10
     },
     {
-      "cc": "VN",
-      "country": "越南",
-      "count": 9,
-      "high": 9
+      "cc": "JP",
+      "country": "日本",
+      "count": 10,
+      "high": 10
     },
     {
       "cc": "CO",
@@ -242,8 +242,8 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 19,
-      "high": 19
+      "count": 20,
+      "high": 20
     },
     {
       "num": 8075,
@@ -266,8 +266,8 @@
       "org": "Korea Telecom",
       "type": "isp",
       "type_label": "运营商/宽带",
-      "count": 13,
-      "high": 13
+      "count": 14,
+      "high": 14
     },
     {
       "num": 135377,
@@ -334,16 +334,16 @@
       "high": 3
     },
     {
-      "num": 28548,
-      "org": "Cablevision, S.A. de C.V.",
+      "num": 9299,
+      "org": "Philippine Long Distance Telephone Company",
       "type": "other",
       "type_label": "其他网络",
       "count": 2,
       "high": 2
     },
     {
-      "num": 141679,
-      "org": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+      "num": 4811,
+      "org": "China Telecom (Group)",
       "type": "isp",
       "type_label": "运营商/宽带",
       "count": 2,
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 124,
-      "high": 124
+      "count": 129,
+      "high": 129
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 112,
-      "high": 112
+      "count": 113,
+      "high": 113
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 52,
-      "high": 52
+      "count": 55,
+      "high": 55
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-10T18:30:22Z",
-      "active_ips": 288
+      "updated_at": "2026-12-11T00:27:47Z",
+      "active_ips": 297
     }
   ]
 }
