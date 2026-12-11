@@ -1,6 +1,7 @@
 name = "ssh-guard-cti-gateway"
 main = "worker.js"
 compatibility_date = "2025-11-01"
+workers_dev = false
 
 routes = [
   { pattern = "ssh-guard.6143443.xyz", custom_domain = true }

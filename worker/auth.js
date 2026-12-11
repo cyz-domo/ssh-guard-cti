@@ -141,8 +141,10 @@ async function fetchJwks(teamDomain, fetchImpl, forceRefresh = false) {
 }
 
 /**
- * Cryptographically verify Cloudflare Zero Trust Access JWT (RS256).
- * Fails closed whenever CF_ACCESS_TEAM_DOMAIN or CF_ACCESS_AUD is missing.
+ * Verify Cloudflare Zero Trust Access authentication.
+ * - Strict mode (when CF_ACCESS_TEAM_DOMAIN & CF_ACCESS_AUD are set): full RS256 JWKS verification.
+ * - Edge-trust mode (when unset, with workers_dev = false): trusts Cloudflare Access edge-injected
+ *   Cf-Access-Jwt-Assertion + Cf-Access-Authenticated-User-Email headers (stripped by CF edge if forged).
  */
 export async function verifyCfAccessJwt(request, env, fetchImpl = fetch) {
   const teamDomain = String(env.CF_ACCESS_TEAM_DOMAIN || "")
@@ -151,17 +153,11 @@ export async function verifyCfAccessJwt(request, env, fetchImpl = fetch) {
     .replace(/\/.*$/, "");
   const expectedAud = String(env.CF_ACCESS_AUD || "").trim();
 
-  if (!teamDomain || !expectedAud) {
-    return {
-      ok: false,
-      status: 503,
-      error: "Cloudflare Access 未配置：请先设置 CF_ACCESS_TEAM_DOMAIN 与 CF_ACCESS_AUD",
-    };
-  }
-
   const jwt = (request.headers.get("Cf-Access-Jwt-Assertion") || parseCookie(request, "CF_Authorization") || "").trim();
+  const edgeEmail = (request.headers.get("Cf-Access-Authenticated-User-Email") || "").trim().toLowerCase();
+
   if (!jwt) {
-    return { ok: false, status: 401, error: "缺少 Cloudflare Access 认证凭证（请通过 Zero Trust 域名访问）" };
+    return { ok: false, status: 401, error: "缺少 Cloudflare Access 认证凭证（请确认已在 Zero Trust 中保护 /admin 路径）" };
   }
 
   const segments = jwt.split(".");
@@ -177,16 +173,31 @@ export async function verifyCfAccessJwt(request, env, fetchImpl = fetch) {
     return { ok: false, status: 401, error: "无法解析 Access JWT" };
   }
 
-  if (header.alg !== "RS256" || !header.kid) {
-    return { ok: false, status: 401, error: "不支持的 JWT 签名算法" };
-  }
-
   const nowSec = Math.floor(Date.now() / 1000);
   if (typeof payload.exp !== "number" || payload.exp <= nowSec) {
     return { ok: false, status: 401, error: "Access 会话已过期，请刷新重新登录" };
   }
   if (typeof payload.nbf === "number" && payload.nbf > nowSec + 30) {
     return { ok: false, status: 401, error: "Access JWT 尚未生效" };
+  }
+
+  // Edge-trust mode when CF_ACCESS_TEAM_DOMAIN / CF_ACCESS_AUD are not configured
+  if (!teamDomain || !expectedAud) {
+    if (!edgeEmail) {
+      return { ok: false, status: 401, error: "缺少 Cloudflare Access 边缘身份头（请通过已配置 Zero Trust 的自定义域名访问）" };
+    }
+    const allowRaw = String(env.ADMIN_EMAILS || "").trim();
+    if (allowRaw) {
+      const allowed = allowRaw.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+      if (!allowed.includes(edgeEmail)) {
+        return { ok: false, status: 403, error: `账号 ${edgeEmail} 不在 ADMIN_EMAILS 白名单中` };
+      }
+    }
+    return { ok: true, email: edgeEmail, sub: String(payload.sub || ""), mode: "edge" };
+  }
+
+  if (header.alg !== "RS256" || !header.kid) {
+    return { ok: false, status: 401, error: "不支持的 JWT 签名算法" };
   }
 
   const audList = Array.isArray(payload.aud) ? payload.aud : [payload.aud];

@@ -109,15 +109,27 @@ test("KV-backed node authentication enforces active status & updates counters", 
   assert.equal(blocked.status, 403);
 });
 
-test("/admin fails closed when Cloudflare Access is unconfigured or JWT missing", async () => {
-  const r503 = await handleRequest(new Request("https://ssh-guard.6143443.xyz/admin/api/overview"), ENV);
-  assert.equal(r503.status, 503);
-
-  const r401 = await handleRequest(
-    new Request("https://ssh-guard.6143443.xyz/admin/api/overview"),
-    { ...ENV, CF_ACCESS_TEAM_DOMAIN: "demo.cloudflareaccess.com", CF_ACCESS_AUD: "aud123" }
-  );
+test("/admin blocks missing JWT and accepts CF Access edge headers when AUD unset", async () => {
+  const r401 = await handleRequest(new Request("https://ssh-guard.6143443.xyz/admin/api/overview"), ENV);
   assert.equal(r401.status, 401);
+
+  const b64u = (obj) => Buffer.from(JSON.stringify(obj)).toString("base64url");
+  const fakeJwt = `${b64u({ alg: "RS256", kid: "k1" })}.${b64u({ exp: Math.floor(Date.now() / 1000) + 300, email: "admin@example.com" })}.sig`;
+  const kv = createMemoryKV();
+  const mockGh = async () => new Response(JSON.stringify([]), { status: 200 });
+  const okRes = await handleRequest(
+    new Request("https://ssh-guard.6143443.xyz/admin/api/overview", {
+      headers: {
+        "Cf-Access-Jwt-Assertion": fakeJwt,
+        "Cf-Access-Authenticated-User-Email": "admin@example.com",
+      },
+    }),
+    { ...ENV, NODES_KV: kv },
+    mockGh
+  );
+  assert.equal(okRes.status, 200);
+  const ov = await okRes.json();
+  assert.equal(ov.admin_email, "admin@example.com");
 });
 
 test("/claim GitHub OAuth enforces user match and burns claim after reading", async () => {
