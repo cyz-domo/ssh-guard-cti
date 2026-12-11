@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:28:09Z",
+  "generated_at": "2026-12-11T06:28:01Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 297,
-    "high": 297,
+    "total": 298,
+    "high": 298,
     "watch": 0,
-    "ipv4": 297,
+    "ipv4": 298,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 297
+      "count": 298
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-11",
       "label": "12-11",
-      "active": 14,
-      "new": 4
+      "active": 15,
+      "new": 5
     }
   ],
   "top_countries": [
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 129,
-      "high": 129
+      "count": 130,
+      "high": 130
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-11T00:27:47Z",
-      "active_ips": 297
+      "updated_at": "2026-12-11T06:27:45Z",
+      "active_ips": 298
     }
   ]
 }

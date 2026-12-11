@@ -57,6 +57,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 165.154.255.63,4,high,69,1,ssh-repeat-offender,65,63,US,美国,加州,142002,Scloud Pte Ltd,other,2026-12-09,2026-12-09,2026-12-23
 36.66.16.233,4,high,69,1,ssh-repeat-offender,64,42,ID,印度尼西亚,,7713,PT Telekomunikasi Indonesia,other,2026-12-05,2026-12-08,2026-12-22
 200.175.61.207,4,high,69,1,ssh-repeat-offender,64,40,BR,巴西,布卢梅瑙,18881,TELEFONICA BRASIL S.A,isp,2026-12-05,2026-12-05,2026-12-19
+190.124.223.110,4,high,69,1,ssh-repeat-offender,63,47,GY,圭亚那,,52253,E-Networks Inc.,other,2026-12-11,2026-12-11,2026-12-25
 45.144.212.160,4,high,69,1,ssh-repeat-offender,63,28,UA,乌克兰,,51396,Pfcloud UG (haftungsbeschrankt),other,2026-12-04,2026-12-07,2026-12-21
 197.248.207.139,4,high,69,1,ssh-repeat-offender,61,59,KE,肯尼亚,奈洛比,37061,Safaricom Limited,other,2026-12-09,2026-12-09,2026-12-23
 154.18.197.35,4,high,69,1,ssh-repeat-offender,61,59,PH,菲律宾,奎松市,142271,EWS DS Networks Inc,other,2026-12-09,2026-12-09,2026-12-23
