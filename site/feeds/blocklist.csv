@@ -289,6 +289,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 46.100.248.130,4,high,67,1,ssh-repeat-offender,17,8,IR,伊朗,,58224,Iran Telecommunication Company PJS,other,2026-11-19,2026-12-11,2026-12-25
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
 175.6.78.102,4,high,67,1,ssh-repeat-offender,16,7,CN,中国,,63835,"No.293,Wanbao Avenue",other,2026-12-08,2026-12-08,2026-12-22
+160.242.67.112,4,high,67,1,ssh-repeat-offender,14,6,ZA,南非,,29286,Skylogic S.p.A.,other,2026-12-12,2026-12-12,2026-12-26
 69.181.53.193,4,high,67,1,ssh-repeat-offender,14,6,US,美国,联合市,7922,"Comcast Cable Communications, LLC",isp,2026-12-11,2026-12-11,2026-12-25
 50.6.207.12,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 50.6.205.232,4,high,67,1,ssh-repeat-offender,14,6,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
