@@ -1,9 +1,42 @@
 {
   "schema_version": 1,
   "node_id": "core-01",
-  "updated_at": "2026-12-12T12:23:15Z",
-  "record_count": 317,
+  "updated_at": "2026-12-12T18:26:14Z",
+  "record_count": 323,
   "records": [
+    {
+      "ip": "78.142.231.41",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
+    {
+      "ip": "45.55.189.219",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
+    {
+      "ip": "43.162.96.212",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
     {
       "ip": "160.242.67.112",
       "scenarios": [
@@ -13,7 +46,40 @@
       "events": 6,
       "first_day": "2026-12-12",
       "last_day": "2026-12-12",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
+    {
+      "ip": "125.162.167.112",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
+    {
+      "ip": "103.48.192.48",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
+    },
+    {
+      "ip": "103.224.243.145",
+      "scenarios": [
+        "ssh-repeat-offender"
+      ],
+      "score": 14,
+      "events": 6,
+      "first_day": "2026-12-12",
+      "last_day": "2026-12-12",
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "190.124.223.110",
@@ -134,7 +200,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "50.6.207.12",
@@ -145,7 +211,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "50.6.205.232",
@@ -156,7 +222,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "50.6.205.177",
@@ -178,7 +244,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "50.6.195.83",
@@ -189,7 +255,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "45.116.78.92",
@@ -211,7 +277,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "35.210.61.208",
@@ -233,7 +299,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "220.80.223.144",
@@ -255,7 +321,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "168.119.158.42",
@@ -266,7 +332,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "150.241.77.28",
@@ -299,7 +365,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "122.160.221.219",
@@ -321,7 +387,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "104.207.64.134",
@@ -332,7 +398,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "103.97.135.244",
@@ -343,7 +409,7 @@
       "events": 6,
       "first_day": "2026-12-11",
       "last_day": "2026-12-11",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "193.47.62.152",
@@ -662,7 +728,7 @@
       "events": 6,
       "first_day": "2026-12-10",
       "last_day": "2026-12-10",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "85.155.15.188",
@@ -673,7 +739,7 @@
       "events": 6,
       "first_day": "2026-11-30",
       "last_day": "2026-12-10",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "81.192.46.49",
@@ -959,7 +1025,7 @@
       "events": 6,
       "first_day": "2026-11-16",
       "last_day": "2026-12-09",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "2.57.122.166",
@@ -2796,7 +2862,7 @@
       "events": 11,
       "first_day": "2026-12-07",
       "last_day": "2026-12-07",
-      "reported_at": "2026-12-12T12:23:15Z"
+      "reported_at": "2026-12-12T18:26:14Z"
     },
     {
       "ip": "52.233.193.61",
