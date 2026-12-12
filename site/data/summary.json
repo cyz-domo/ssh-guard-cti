@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:21:33Z",
+  "generated_at": "2026-12-12T00:22:15Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -51,12 +51,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-28",
-      "label": "11-28",
-      "active": 0,
-      "new": 2
-    },
     {
       "date": "2026-11-29",
       "label": "11-29",
@@ -134,6 +128,12 @@
       "label": "12-11",
       "active": 33,
       "new": 18
+    },
+    {
+      "date": "2026-12-12",
+      "label": "12-12",
+      "active": 0,
+      "new": 0
     }
   ],
   "top_countries": [
@@ -382,7 +382,7 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-11T18:21:17Z",
+      "updated_at": "2026-12-12T00:21:42Z",
       "active_ips": 316
     }
   ]
