@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:23:32Z",
+  "generated_at": "2026-12-12T18:26:45Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 317,
-    "high": 317,
+    "total": 323,
+    "high": 323,
     "watch": 0,
-    "ipv4": 317,
+    "ipv4": 323,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 317
+      "count": 323
     }
   ],
   "daily": [
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-12",
       "label": "12-12",
-      "active": 1,
-      "new": 1
+      "active": 7,
+      "new": 7
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 49,
-      "high": 49
+      "count": 51,
+      "high": 51
     },
     {
       "cc": "BR",
@@ -150,16 +150,16 @@
       "high": 22
     },
     {
-      "cc": "KR",
-      "country": "韩国",
+      "cc": "ID",
+      "country": "印度尼西亚",
       "count": 21,
       "high": 21
     },
     {
-      "cc": "ID",
-      "country": "印度尼西亚",
-      "count": 20,
-      "high": 20
+      "cc": "KR",
+      "country": "韩国",
+      "count": 21,
+      "high": 21
     },
     {
       "cc": "CN",
@@ -168,16 +168,16 @@
       "high": 18
     },
     {
-      "cc": "HK",
-      "country": "香港",
+      "cc": "IN",
+      "country": "印度",
       "count": 17,
       "high": 17
     },
     {
-      "cc": "IN",
-      "country": "印度",
-      "count": 16,
-      "high": 16
+      "cc": "HK",
+      "country": "香港",
+      "count": 17,
+      "high": 17
     },
     {
       "cc": "SG",
@@ -188,8 +188,8 @@
     {
       "cc": "VN",
       "country": "越南",
-      "count": 13,
-      "high": 13
+      "count": 14,
+      "high": 14
     },
     {
       "cc": "FR",
@@ -216,19 +216,27 @@
       "high": 7
     },
     {
-      "cc": "TH",
-      "country": "泰国",
+      "cc": "NL",
+      "country": "荷兰",
       "count": 6,
       "high": 6
     },
     {
-      "cc": "SN",
-      "country": "塞内加尔",
-      "count": 5,
-      "high": 5
+      "cc": "TH",
+      "country": "泰国",
+      "count": 6,
+      "high": 6
     }
   ],
   "top_asns": [
+    {
+      "num": 132203,
+      "org": "Tencent Building, Kejizhongyi Avenue",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 24,
+      "high": 24
+    },
     {
       "num": 31898,
       "org": "Oracle Corporation",
@@ -236,14 +244,6 @@
       "type_label": "云厂商/机房",
       "count": 24,
       "high": 24
-    },
-    {
-      "num": 132203,
-      "org": "Tencent Building, Kejizhongyi Avenue",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 23,
-      "high": 23
     },
     {
       "num": 8075,
@@ -270,20 +270,20 @@
       "high": 14
     },
     {
-      "num": 135377,
-      "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "num": 14061,
+      "org": "DigitalOcean, LLC",
       "type": "cloud",
       "type_label": "云厂商/机房",
       "count": 9,
       "high": 9
     },
     {
-      "num": 14061,
-      "org": "DigitalOcean, LLC",
+      "num": 135377,
+      "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 8,
-      "high": 8
+      "count": 9,
+      "high": 9
     },
     {
       "num": 45899,
@@ -308,6 +308,14 @@
       "type_label": "其他网络",
       "count": 5,
       "high": 5
+    },
+    {
+      "num": 7713,
+      "org": "PT Telekomunikasi Indonesia",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 3,
+      "high": 3
     },
     {
       "num": 17451,
@@ -340,28 +348,20 @@
       "type_label": "运营商/宽带",
       "count": 3,
       "high": 3
-    },
-    {
-      "num": 3786,
-      "org": "LG DACOM Corporation",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 3,
-      "high": 3
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 134,
-      "high": 134
+      "count": 138,
+      "high": 138
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 121,
-      "high": 121
+      "count": 123,
+      "high": 123
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-12T12:23:15Z",
-      "active_ips": 317
+      "updated_at": "2026-12-12T18:26:27Z",
+      "active_ips": 323
     }
   ]
 }
