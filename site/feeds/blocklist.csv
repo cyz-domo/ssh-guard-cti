@@ -318,6 +318,10 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
 124.222.37.57,4,high,67,1,ssh-repeat-offender,14,12,CN,中国,上海,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-09,2026-12-09,2026-12-23
+43.129.53.159,4,high,67,1,ssh-repeat-offender,13,11,ID,印度尼西亚,雅加达,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-13,2026-12-13,2026-12-27
+189.50.142.82,4,high,67,1,ssh-repeat-offender,13,11,BR,巴西,普鲁登特总统城,22381,SAMM TECNOLOGIA E TELECOMUNICACOES S.A,other,2026-12-13,2026-12-13,2026-12-27
+145.239.89.124,4,high,67,1,ssh-repeat-offender,13,11,PL,波兰,弗罗茨瓦夫,16276,OVH SAS,cloud,2026-12-02,2026-12-13,2026-12-27
+104.248.201.187,4,high,67,1,ssh-repeat-offender,13,11,NL,荷兰,阿姆斯特丹,14061,"DigitalOcean, LLC",cloud,2026-12-13,2026-12-13,2026-12-27
 45.232.73.84,4,high,67,1,ssh-repeat-offender,13,11,BR,巴西,隆德里纳,267251,TELEFONARNET TELECOMUNICACOES,other,2026-12-07,2026-12-07,2026-12-21
 117.72.30.31,4,high,67,1,ssh-repeat-offender,13,11,CN,中国,,141679,China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch,isp,2026-12-05,2026-12-05,2026-12-19
 85.155.15.188,4,high,67,1,ssh-repeat-offender,12,6,DE,德国,,199457,SolidCore Hosting LTD,cloud,2026-11-30,2026-12-10,2026-12-24
