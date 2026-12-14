@@ -280,6 +280,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 181.127.145.146,4,high,67,1,ssh-repeat-offender,22,12,PY,巴拉圭,圣洛伦索,23201,Telecel S.A.,other,2026-12-06,2026-12-07,2026-12-21
 119.92.70.82,4,high,67,1,ssh-repeat-offender,22,8,PH,菲律宾,Magalang,9299,Philippine Long Distance Telephone Company,other,2026-12-07,2026-12-07,2026-12-21
 43.130.37.204,4,high,67,1,ssh-repeat-offender,21,13,US,美国,圣克拉拉,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-14,2026-12-14,2026-12-28
+20.127.185.37,4,high,67,1,ssh-repeat-offender,21,13,US,美国,Dulles,8075,Microsoft Corporation,cloud,2026-12-14,2026-12-14,2026-12-28
 202.184.146.96,4,high,67,1,ssh-repeat-offender,21,13,MY,马来西亚,赛城,9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A",other,2026-12-13,2026-12-13,2026-12-27
 85.216.81.75,4,high,67,1,ssh-repeat-offender,21,14,DE,德国,里斯河畔比伯拉赫,3209,Vodafone GmbH,isp,2026-12-08,2026-12-09,2026-12-23
 197.243.14.52,4,high,67,1,ssh-repeat-offender,21,13,RW,卢旺达,吉佳利,37228,KT RWANDA NETWORK Ltd,other,2026-12-08,2026-12-08,2026-12-22
