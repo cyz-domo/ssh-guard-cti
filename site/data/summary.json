@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:49:37Z",
+  "generated_at": "2026-12-14T12:29:32Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 387,
-    "high": 387,
+    "total": 392,
+    "high": 392,
     "watch": 0,
-    "ipv4": 387,
+    "ipv4": 392,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 387
+      "count": 392
     }
   ],
   "daily": [
@@ -55,7 +55,7 @@
       "date": "2026-12-01",
       "label": "12-01",
       "active": 0,
-      "new": 5
+      "new": 6
     },
     {
       "date": "2026-12-02",
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-14",
       "label": "12-14",
-      "active": 6,
-      "new": 4
+      "active": 11,
+      "new": 7
     }
   ],
   "top_countries": [
@@ -176,8 +176,8 @@
     {
       "cc": "SG",
       "country": "新加坡",
-      "count": 20,
-      "high": 20
+      "count": 21,
+      "high": 21
     },
     {
       "cc": "IN",
@@ -194,14 +194,20 @@
     {
       "cc": "FR",
       "country": "法国",
-      "count": 12,
-      "high": 12
+      "count": 13,
+      "high": 13
     },
     {
       "cc": "JP",
       "country": "日本",
       "count": 11,
       "high": 11
+    },
+    {
+      "cc": "MX",
+      "country": "墨西哥",
+      "count": 9,
+      "high": 9
     },
     {
       "cc": "DE",
@@ -220,12 +226,6 @@
       "country": "塞内加尔",
       "count": 7,
       "high": 7
-    },
-    {
-      "cc": "MX",
-      "country": "墨西哥",
-      "count": 7,
-      "high": 7
     }
   ],
   "top_asns": [
@@ -234,8 +234,8 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 31,
-      "high": 31
+      "count": 32,
+      "high": 32
     },
     {
       "num": 132203,
@@ -258,8 +258,8 @@
       "org": "OVH SAS",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 16,
-      "high": 16
+      "count": 17,
+      "high": 17
     },
     {
       "num": 4766,
@@ -294,6 +294,14 @@
       "high": 8
     },
     {
+      "num": 8151,
+      "org": "UNINET",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 7,
+      "high": 7
+    },
+    {
       "num": 150436,
       "org": "Byteplus Pte. Ltd.",
       "type": "other",
@@ -308,14 +316,6 @@
       "type_label": "其他网络",
       "count": 7,
       "high": 7
-    },
-    {
-      "num": 8151,
-      "org": "UNINET",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 5,
-      "high": 5
     },
     {
       "num": 45090,
@@ -354,14 +354,14 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 162,
-      "high": 162
+      "count": 165,
+      "high": 165
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 146,
-      "high": 146
+      "count": 148,
+      "high": 148
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-14T06:23:37Z",
-      "active_ips": 387
+      "updated_at": "2026-12-14T12:29:16Z",
+      "active_ips": 392
     }
   ]
 }
