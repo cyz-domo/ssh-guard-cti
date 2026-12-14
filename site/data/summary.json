@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:29:32Z",
+  "generated_at": "2026-12-14T18:28:55Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 392,
-    "high": 392,
+    "total": 397,
+    "high": 397,
     "watch": 0,
-    "ipv4": 392,
+    "ipv4": 397,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 392
+      "count": 397
     }
   ],
   "daily": [
@@ -55,7 +55,7 @@
       "date": "2026-12-01",
       "label": "12-01",
       "active": 0,
-      "new": 6
+      "new": 7
     },
     {
       "date": "2026-12-02",
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-14",
       "label": "12-14",
-      "active": 11,
-      "new": 7
+      "active": 14,
+      "new": 8
     }
   ],
   "top_countries": [
@@ -152,20 +152,20 @@
     {
       "cc": "ID",
       "country": "印度尼西亚",
-      "count": 26,
-      "high": 26
+      "count": 27,
+      "high": 27
+    },
+    {
+      "cc": "VN",
+      "country": "越南",
+      "count": 25,
+      "high": 25
     },
     {
       "cc": "CN",
       "country": "中国",
       "count": 25,
       "high": 25
-    },
-    {
-      "cc": "VN",
-      "country": "越南",
-      "count": 23,
-      "high": 23
     },
     {
       "cc": "KR",
@@ -278,20 +278,20 @@
       "high": 11
     },
     {
+      "num": 45899,
+      "org": "VNPT Corp",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 9,
+      "high": 9
+    },
+    {
       "num": 135377,
       "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
       "type": "cloud",
       "type_label": "云厂商/机房",
       "count": 9,
       "high": 9
-    },
-    {
-      "num": 45899,
-      "org": "VNPT Corp",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 8,
-      "high": 8
     },
     {
       "num": 8151,
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 165,
-      "high": 165
+      "count": 168,
+      "high": 168
     },
     {
       "type": "cloud",
@@ -366,8 +366,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 79,
-      "high": 79
+      "count": 81,
+      "high": 81
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-14T12:29:16Z",
-      "active_ips": 392
+      "updated_at": "2026-12-14T18:28:30Z",
+      "active_ips": 397
     }
   ]
 }
