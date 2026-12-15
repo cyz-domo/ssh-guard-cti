@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:02:18Z",
+  "generated_at": "2026-12-15T12:24:10Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 407,
-    "high": 407,
+    "total": 411,
+    "high": 411,
     "watch": 0,
-    "ipv4": 407,
+    "ipv4": 411,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 407
+      "count": 411
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-15",
       "label": "12-15",
-      "active": 12,
-      "new": 8
+      "active": 16,
+      "new": 10
     }
   ],
   "top_countries": [
@@ -158,18 +158,18 @@
     {
       "cc": "KR",
       "country": "韩国",
+      "count": 27,
+      "high": 27
+    },
+    {
+      "cc": "CN",
+      "country": "中国",
       "count": 26,
       "high": 26
     },
     {
       "cc": "VN",
       "country": "越南",
-      "count": 25,
-      "high": 25
-    },
-    {
-      "cc": "CN",
-      "country": "中国",
       "count": 25,
       "high": 25
     },
@@ -206,8 +206,8 @@
     {
       "cc": "MX",
       "country": "墨西哥",
-      "count": 9,
-      "high": 9
+      "count": 10,
+      "high": 10
     },
     {
       "cc": "DE",
@@ -258,8 +258,8 @@
       "org": "Korea Telecom",
       "type": "isp",
       "type_label": "运营商/宽带",
-      "count": 17,
-      "high": 17
+      "count": 18,
+      "high": 18
     },
     {
       "num": 16276,
@@ -298,8 +298,8 @@
       "org": "UNINET",
       "type": "other",
       "type_label": "其他网络",
-      "count": 7,
-      "high": 7
+      "count": 8,
+      "high": 8
     },
     {
       "num": 150436,
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 171,
-      "high": 171
+      "count": 173,
+      "high": 173
     },
     {
       "type": "cloud",
@@ -366,8 +366,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 85,
-      "high": 85
+      "count": 87,
+      "high": 87
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-15T06:21:58Z",
-      "active_ips": 407
+      "updated_at": "2026-12-15T12:23:30Z",
+      "active_ips": 411
     }
   ]
 }
