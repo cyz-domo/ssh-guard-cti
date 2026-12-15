@@ -306,6 +306,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 113.16.199.158,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,137693,"CHINATELECOM Guangxi Nanning IDC networkdescr: Nanning , Guangxi Province, P.R.China.",isp,2026-12-10,2026-12-10,2026-12-24
 175.155.122.208,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,4837,CHINA UNICOM China169 Backbone,isp,2026-11-29,2026-12-08,2026-12-22
 14.103.117.97,4,high,67,1,ssh-repeat-offender,20,7,CN,中国,,4811,China Telecom (Group),isp,2026-12-05,2026-12-05,2026-12-19
+216.147.123.116,4,high,67,1,ssh-repeat-offender,19,9,AZ,阿塞拜疆,巴库,14593,Space Exploration Technologies Corporation,other,2026-12-16,2026-12-16,2026-12-30
 171.237.170.148,4,high,67,1,ssh-repeat-offender,19,7,VN,越南,河内,7552,Viettel Group,isp,2026-12-13,2026-12-13,2026-12-27
 118.196.119.108,4,high,67,1,ssh-repeat-offender,19,7,CN,中国,,4811,China Telecom (Group),isp,2026-12-13,2026-12-13,2026-12-27
 81.193.216.17,4,high,67,1,ssh-repeat-offender,19,9,PT,葡萄牙,Madalena,3243,Servicos De Comunicacoes E Multimedia S.A.,other,2026-12-05,2026-12-12,2026-12-26
@@ -316,6 +317,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 183.91.186.36,4,high,67,1,ssh-repeat-offender,19,9,VN,越南,,131127,GLOBAL TECHNOLOGY - TELECOMMUNICATIONS CORPORATION,other,2026-11-18,2026-12-07,2026-12-21
 180.76.98.88,4,high,67,1,ssh-repeat-offender,19,9,CN,中国,,38365,"Beijing Baidu Netcom Science and Technology Co., Ltd.",other,2026-11-19,2026-12-07,2026-12-21
 177.101.105.169,4,high,67,1,ssh-repeat-offender,19,9,BR,巴西,布卢梅瑙,28343,UNIFIQUE TELECOMUNICACOES S/A,other,2026-12-07,2026-12-07,2026-12-21
+182.70.254.196,4,high,67,1,ssh-repeat-offender,18,6,IN,印度,乌贾因,24560,"Bharti Airtel Ltd., Telemedia Services",isp,2026-11-27,2026-12-15,2026-12-29
 14.103.18.123,4,high,67,1,ssh-repeat-offender,18,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-17,2026-12-13,2026-12-27
 201.124.162.162,4,high,67,1,ssh-repeat-offender,18,6,MX,墨西哥,Cuauhtémoc,8151,UNINET,other,2026-12-12,2026-12-12,2026-12-26
 14.103.117.88,4,high,67,1,ssh-repeat-offender,18,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-28,2026-12-11,2026-12-25
@@ -331,6 +333,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 187.132.134.205,4,high,67,1,ssh-repeat-offender,14,6,MX,墨西哥,普埃布拉,8151,UNINET,other,2026-11-29,2026-12-15,2026-12-29
 184.51.33.18,4,high,67,1,ssh-repeat-offender,14,6,US,美国,剑桥,12222,"Akamai Technologies, Inc.",cloud,2026-12-15,2026-12-15,2026-12-29
 175.119.225.92,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,Dongjak-gu,9318,SK Broadband Co Ltd,isp,2026-12-15,2026-12-15,2026-12-29
+122.168.123.73,4,high,67,1,ssh-repeat-offender,14,6,IN,印度,印多尔,24560,"Bharti Airtel Ltd., Telemedia Services",isp,2026-11-27,2026-12-15,2026-12-29
 121.184.144.232,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,大田广域市,4766,Korea Telecom,isp,2026-11-15,2026-12-15,2026-12-29
 114.130.85.36,4,high,67,1,ssh-repeat-offender,14,6,BD,孟加拉国,,17806,Tire-1 IP Transit Provider of Bangladesh,other,2026-11-29,2026-12-15,2026-12-29
 103.176.20.115,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131366,Lanit Technology and Communication Joint Stock Company,other,2026-12-01,2026-12-15,2026-12-29
