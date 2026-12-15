@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:28:55Z",
+  "generated_at": "2026-12-15T00:22:11Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 397,
-    "high": 397,
+    "total": 400,
+    "high": 400,
     "watch": 0,
-    "ipv4": 397,
+    "ipv4": 400,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 397
+      "count": 400
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-01",
-      "label": "12-01",
-      "active": 0,
-      "new": 7
-    },
     {
       "date": "2026-12-02",
       "label": "12-02",
@@ -134,14 +128,20 @@
       "label": "12-14",
       "active": 14,
       "new": 8
+    },
+    {
+      "date": "2026-12-15",
+      "label": "12-15",
+      "active": 5,
+      "new": 3
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 67,
-      "high": 67
+      "count": 68,
+      "high": 68
     },
     {
       "cc": "BR",
@@ -250,8 +250,8 @@
       "org": "Microsoft Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 20,
-      "high": 20
+      "count": 21,
+      "high": 21
     },
     {
       "num": 16276,
@@ -354,14 +354,14 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 168,
-      "high": 168
+      "count": 169,
+      "high": 169
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 148,
-      "high": 148
+      "count": 150,
+      "high": 150
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-14T18:28:30Z",
-      "active_ips": 397
+      "updated_at": "2026-12-15T00:21:54Z",
+      "active_ips": 400
     }
   ]
 }

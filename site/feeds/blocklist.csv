@@ -322,6 +322,8 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 187.170.231.190,4,high,67,1,ssh-repeat-offender,16,6,MX,墨西哥,Cuauhtémoc,8151,UNINET,other,2026-12-12,2026-12-12,2026-12-26
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
 175.6.78.102,4,high,67,1,ssh-repeat-offender,16,7,CN,中国,,63835,"No.293,Wanbao Avenue",other,2026-12-08,2026-12-08,2026-12-22
+184.51.33.18,4,high,67,1,ssh-repeat-offender,14,6,US,美国,剑桥,12222,"Akamai Technologies, Inc.",cloud,2026-12-15,2026-12-15,2026-12-29
+114.130.85.36,4,high,67,1,ssh-repeat-offender,14,6,BD,孟加拉国,,17806,Tire-1 IP Transit Provider of Bangladesh,other,2026-11-29,2026-12-15,2026-12-29
 103.176.20.115,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131366,Lanit Technology and Communication Joint Stock Company,other,2026-12-01,2026-12-15,2026-12-29
 50.6.22.250,4,high,67,1,ssh-repeat-offender,14,6,US,美国,凤凰城,31898,Oracle Corporation,cloud,2026-12-14,2026-12-14,2026-12-28
 209.99.190.200,4,high,67,1,ssh-repeat-offender,14,6,CH,瑞士,苏黎世,402253,SKN Subnet & Telecom Ltd,isp,2026-11-29,2026-12-14,2026-12-28
@@ -373,6 +375,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
 124.222.37.57,4,high,67,1,ssh-repeat-offender,14,12,CN,中国,上海,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-09,2026-12-09,2026-12-23
+4.210.91.174,4,high,67,1,ssh-repeat-offender,13,11,IE,爱尔兰,都柏林,8075,Microsoft Corporation,cloud,2026-12-15,2026-12-15,2026-12-29
 81.192.46.29,4,high,67,1,ssh-repeat-offender,13,11,MA,摩洛哥,卡萨布兰卡,6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,isp,2026-12-13,2026-12-13,2026-12-27
 69.5.20.205,4,high,67,1,ssh-repeat-offender,13,11,ID,印度尼西亚,Yogyakarta,150436,Byteplus Pte. Ltd.,other,2026-12-13,2026-12-13,2026-12-27
 50.6.207.74,4,high,67,1,ssh-repeat-offender,13,11,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-13,2026-12-13,2026-12-27
