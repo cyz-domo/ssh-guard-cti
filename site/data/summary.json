@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:22:11Z",
+  "generated_at": "2026-12-15T06:22:18Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 400,
-    "high": 400,
+    "total": 407,
+    "high": 407,
     "watch": 0,
-    "ipv4": 400,
+    "ipv4": 407,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 400
+      "count": 407
     }
   ],
   "daily": [
@@ -55,7 +55,7 @@
       "date": "2026-12-02",
       "label": "12-02",
       "active": 0,
-      "new": 9
+      "new": 10
     },
     {
       "date": "2026-12-03",
@@ -91,7 +91,7 @@
       "date": "2026-12-08",
       "label": "12-08",
       "active": 78,
-      "new": 58
+      "new": 59
     },
     {
       "date": "2026-12-09",
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-15",
       "label": "12-15",
-      "active": 5,
-      "new": 3
+      "active": 12,
+      "new": 8
     }
   ],
   "top_countries": [
@@ -156,6 +156,12 @@
       "high": 27
     },
     {
+      "cc": "KR",
+      "country": "韩国",
+      "count": 26,
+      "high": 26
+    },
+    {
       "cc": "VN",
       "country": "越南",
       "count": 25,
@@ -168,22 +174,16 @@
       "high": 25
     },
     {
-      "cc": "KR",
-      "country": "韩国",
+      "cc": "SG",
+      "country": "新加坡",
       "count": 22,
       "high": 22
     },
     {
-      "cc": "SG",
-      "country": "新加坡",
-      "count": 21,
-      "high": 21
-    },
-    {
       "cc": "IN",
       "country": "印度",
-      "count": 19,
-      "high": 19
+      "count": 20,
+      "high": 20
     },
     {
       "cc": "HK",
@@ -250,8 +250,16 @@
       "org": "Microsoft Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 21,
-      "high": 21
+      "count": 22,
+      "high": 22
+    },
+    {
+      "num": 4766,
+      "org": "Korea Telecom",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 17,
+      "high": 17
     },
     {
       "num": 16276,
@@ -260,14 +268,6 @@
       "type_label": "云厂商/机房",
       "count": 17,
       "high": 17
-    },
-    {
-      "num": 4766,
-      "org": "Korea Telecom",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 14,
-      "high": 14
     },
     {
       "num": 14061,
@@ -342,10 +342,10 @@
       "high": 4
     },
     {
-      "num": 396982,
-      "org": "Google LLC",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
+      "num": 9318,
+      "org": "SK Broadband Co Ltd",
+      "type": "isp",
+      "type_label": "运营商/宽带",
       "count": 3,
       "high": 3
     }
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 169,
-      "high": 169
+      "count": 171,
+      "high": 171
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 150,
-      "high": 150
+      "count": 151,
+      "high": 151
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 81,
-      "high": 81
+      "count": 85,
+      "high": 85
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-15T00:21:54Z",
-      "active_ips": 400
+      "updated_at": "2026-12-15T06:21:58Z",
+      "active_ips": 407
     }
   ]
 }
