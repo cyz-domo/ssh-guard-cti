@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:09:01Z",
+  "generated_at": "2026-12-16T18:22:16Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 416,
-    "high": 416,
+    "total": 418,
+    "high": 418,
     "watch": 0,
-    "ipv4": 416,
+    "ipv4": 418,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 416
+      "count": 418
     }
   ],
   "daily": [
@@ -127,12 +127,12 @@
       "date": "2026-12-15",
       "label": "12-15",
       "active": 18,
-      "new": 11
+      "new": 12
     },
     {
       "date": "2026-12-16",
       "label": "12-16",
-      "active": 3,
+      "active": 4,
       "new": 1
     }
   ],
@@ -144,14 +144,14 @@
       "high": 68
     },
     {
-      "cc": "BR",
-      "country": "巴西",
-      "count": 27,
-      "high": 27
-    },
-    {
       "cc": "CN",
       "country": "中国",
+      "count": 28,
+      "high": 28
+    },
+    {
+      "cc": "BR",
+      "country": "巴西",
       "count": 27,
       "high": 27
     },
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 174,
-      "high": 174
+      "count": 175,
+      "high": 175
     },
     {
       "type": "cloud",
@@ -366,8 +366,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 90,
-      "high": 90
+      "count": 91,
+      "high": 91
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-16T12:28:19Z",
-      "active_ips": 416
+      "updated_at": "2026-12-16T18:21:57Z",
+      "active_ips": 418
     }
   ]
 }
