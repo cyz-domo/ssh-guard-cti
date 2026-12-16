@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:29:46Z",
+  "generated_at": "2026-12-16T12:28:38Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -234,8 +234,8 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 32,
-      "high": 32
+      "count": 33,
+      "high": 33
     },
     {
       "num": 132203,
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 176,
-      "high": 176
+      "count": 174,
+      "high": 174
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 151,
-      "high": 151
+      "count": 152,
+      "high": 152
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 89,
-      "high": 89
+      "count": 90,
+      "high": 90
     }
   ],
   "nodes": [
@@ -382,7 +382,7 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-16T06:29:29Z",
+      "updated_at": "2026-12-16T12:28:19Z",
       "active_ips": 416
     }
   ]
