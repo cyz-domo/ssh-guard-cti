@@ -284,6 +284,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 101.96.202.48,4,high,67,1,ssh-repeat-offender,22,8,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-10,2026-12-10,2026-12-24
 181.127.145.146,4,high,67,1,ssh-repeat-offender,22,12,PY,巴拉圭,圣洛伦索,23201,Telecel S.A.,other,2026-12-06,2026-12-07,2026-12-21
 119.92.70.82,4,high,67,1,ssh-repeat-offender,22,8,PH,菲律宾,Magalang,9299,Philippine Long Distance Telephone Company,other,2026-12-07,2026-12-07,2026-12-21
+111.238.174.6,4,high,67,1,ssh-repeat-offender,21,13,JP,日本,Shakujiimachi,2516,KDDI CORPORATION,isp,2026-11-30,2026-12-18,2027-01-01
 103.43.191.43,4,high,67,1,ssh-repeat-offender,21,13,SG,新加坡,,139021,West263 International Limited,other,2026-12-02,2026-12-15,2026-12-29
 43.130.37.204,4,high,67,1,ssh-repeat-offender,21,13,US,美国,圣克拉拉,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-14,2026-12-14,2026-12-28
 20.127.185.37,4,high,67,1,ssh-repeat-offender,21,13,US,美国,Dulles,8075,Microsoft Corporation,cloud,2026-12-14,2026-12-14,2026-12-28
@@ -309,6 +310,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 113.16.199.158,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,137693,"CHINATELECOM Guangxi Nanning IDC networkdescr: Nanning , Guangxi Province, P.R.China.",isp,2026-12-10,2026-12-10,2026-12-24
 175.155.122.208,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,4837,CHINA UNICOM China169 Backbone,isp,2026-11-29,2026-12-08,2026-12-22
 14.103.117.97,4,high,67,1,ssh-repeat-offender,20,7,CN,中国,,4811,China Telecom (Group),isp,2026-12-05,2026-12-05,2026-12-19
+159.223.97.218,4,high,67,1,ssh-repeat-offender,19,9,US,美国,北伯根,14061,"DigitalOcean, LLC",cloud,2026-12-18,2026-12-18,2027-01-01
 216.147.123.116,4,high,67,1,ssh-repeat-offender,19,9,AZ,阿塞拜疆,巴库,14593,Space Exploration Technologies Corporation,other,2026-12-16,2026-12-16,2026-12-30
 171.237.170.148,4,high,67,1,ssh-repeat-offender,19,7,VN,越南,河内,7552,Viettel Group,isp,2026-12-13,2026-12-13,2026-12-27
 118.196.119.108,4,high,67,1,ssh-repeat-offender,19,7,CN,中国,,4811,China Telecom (Group),isp,2026-12-13,2026-12-13,2026-12-27

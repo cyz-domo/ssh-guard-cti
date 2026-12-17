@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:56:22Z",
+  "generated_at": "2026-12-17T18:24:19Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 420,
-    "high": 420,
+    "total": 422,
+    "high": 422,
     "watch": 0,
-    "ipv4": 420,
+    "ipv4": 422,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 420
+      "count": 422
     }
   ],
   "daily": [
@@ -140,8 +140,8 @@
     {
       "cc": "US",
       "country": "美国",
-      "count": 68,
-      "high": 68
+      "count": 69,
+      "high": 69
     },
     {
       "cc": "CN",
@@ -200,8 +200,8 @@
     {
       "cc": "JP",
       "country": "日本",
-      "count": 11,
-      "high": 11
+      "count": 12,
+      "high": 12
     },
     {
       "cc": "MX",
@@ -274,8 +274,8 @@
       "org": "DigitalOcean, LLC",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 11,
-      "high": 11
+      "count": 12,
+      "high": 12
     },
     {
       "num": 45899,
@@ -360,14 +360,14 @@
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 152,
-      "high": 152
+      "count": 153,
+      "high": 153
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 92,
-      "high": 92
+      "count": 93,
+      "high": 93
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-17T12:26:50Z",
-      "active_ips": 420
+      "updated_at": "2026-12-17T18:24:02Z",
+      "active_ips": 422
     }
   ]
 }
