@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:22:16Z",
+  "generated_at": "2026-12-17T00:00:12Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -51,12 +51,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-03",
-      "label": "12-03",
-      "active": 0,
-      "new": 9
-    },
     {
       "date": "2026-12-04",
       "label": "12-04",
@@ -133,6 +127,12 @@
       "date": "2026-12-16",
       "label": "12-16",
       "active": 4,
+      "new": 1
+    },
+    {
+      "date": "2026-12-17",
+      "label": "12-17",
+      "active": 1,
       "new": 1
     }
   ],
