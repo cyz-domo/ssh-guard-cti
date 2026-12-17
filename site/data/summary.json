@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:00:12Z",
+  "generated_at": "2026-12-17T00:28:51Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 418,
-    "high": 418,
+    "total": 420,
+    "high": 420,
     "watch": 0,
-    "ipv4": 418,
+    "ipv4": 420,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 418
+      "count": 420
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-17",
       "label": "12-17",
-      "active": 1,
-      "new": 1
+      "active": 3,
+      "new": 2
     }
   ],
   "top_countries": [
@@ -146,8 +146,8 @@
     {
       "cc": "CN",
       "country": "中国",
-      "count": 28,
-      "high": 28
+      "count": 29,
+      "high": 29
     },
     {
       "cc": "BR",
@@ -318,6 +318,14 @@
       "high": 7
     },
     {
+      "num": 4811,
+      "org": "China Telecom (Group)",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 5,
+      "high": 5
+    },
+    {
       "num": 24560,
       "org": "Bharti Airtel Ltd., Telemedia Services",
       "type": "isp",
@@ -334,14 +342,6 @@
       "high": 4
     },
     {
-      "num": 4811,
-      "org": "China Telecom (Group)",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 4,
-      "high": 4
-    },
-    {
       "num": 7713,
       "org": "PT Telekomunikasi Indonesia",
       "type": "other",
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 175,
-      "high": 175
+      "count": 176,
+      "high": 176
     },
     {
       "type": "cloud",
@@ -366,8 +366,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 91,
-      "high": 91
+      "count": 92,
+      "high": 92
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-16T18:21:57Z",
-      "active_ips": 418
+      "updated_at": "2026-12-17T00:28:31Z",
+      "active_ips": 420
     }
   ]
 }

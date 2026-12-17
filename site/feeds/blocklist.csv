@@ -327,6 +327,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 101.33.231.146,4,high,67,1,ssh-repeat-offender,18,7,CN,中国,广州市,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-11,2026-12-11,2026-12-25
 46.29.26.140,4,high,67,1,ssh-repeat-offender,17,9,TR,土耳其,,132359,M/S ROBI TRADERS,other,2026-12-11,2026-12-13,2026-12-27
 46.100.248.130,4,high,67,1,ssh-repeat-offender,17,8,IR,伊朗,,58224,Iran Telecommunication Company PJS,other,2026-11-19,2026-12-11,2026-12-25
+14.103.118.25,4,high,67,1,ssh-repeat-offender,16,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-29,2026-12-17,2026-12-31
 187.194.140.184,4,high,67,1,ssh-repeat-offender,16,6,MX,墨西哥,普埃布拉,8151,UNINET,other,2026-12-14,2026-12-14,2026-12-28
 187.170.231.190,4,high,67,1,ssh-repeat-offender,16,6,MX,墨西哥,Cuauhtémoc,8151,UNINET,other,2026-12-12,2026-12-12,2026-12-26
 43.161.254.87,4,high,67,1,ssh-repeat-offender,16,13,HK,香港,香港,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-08,2026-12-22
@@ -392,6 +393,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
 124.222.37.57,4,high,67,1,ssh-repeat-offender,14,12,CN,中国,上海,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-09,2026-12-09,2026-12-23
+151.60.67.8,4,high,67,1,ssh-repeat-offender,13,11,IT,意大利,都灵,1267,Wind Tre S.p.A.,other,2026-12-17,2026-12-17,2026-12-31
 61.76.38.54,4,high,67,1,ssh-repeat-offender,13,11,KR,韩国,蔚山,4766,Korea Telecom,isp,2026-12-15,2026-12-15,2026-12-29
 4.210.91.174,4,high,67,1,ssh-repeat-offender,13,11,IE,爱尔兰,都柏林,8075,Microsoft Corporation,cloud,2026-12-15,2026-12-15,2026-12-29
 81.192.46.29,4,high,67,1,ssh-repeat-offender,13,11,MA,摩洛哥,卡萨布兰卡,6713,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,isp,2026-12-13,2026-12-13,2026-12-27
