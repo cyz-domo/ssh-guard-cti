@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:00:18Z",
+  "generated_at": "2026-12-18T00:24:03Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 422,
-    "high": 422,
+    "total": 421,
+    "high": 421,
     "watch": 0,
-    "ipv4": 422,
+    "ipv4": 421,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 0
+    "expired_pruned": 1
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 422
+      "count": 421
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-04",
-      "label": "12-04",
-      "active": 1,
-      "new": 4
-    },
     {
       "date": "2026-12-05",
       "label": "12-05",
@@ -134,6 +128,12 @@
       "label": "12-17",
       "active": 3,
       "new": 2
+    },
+    {
+      "date": "2026-12-18",
+      "label": "12-18",
+      "active": 2,
+      "new": 1
     }
   ],
   "top_countries": [
@@ -222,8 +222,8 @@
       "high": 8
     },
     {
-      "cc": "SN",
-      "country": "塞内加尔",
+      "cc": "CO",
+      "country": "哥伦比亚",
       "count": 7,
       "high": 7
     }
@@ -314,8 +314,8 @@
       "org": "IDDQD-AS",
       "type": "other",
       "type_label": "其他网络",
-      "count": 7,
-      "high": 7
+      "count": 6,
+      "high": 6
     },
     {
       "num": 4811,
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 176,
-      "high": 176
+      "count": 175,
+      "high": 175
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-17T18:24:02Z",
-      "active_ips": 422
+      "updated_at": "2026-12-18T00:23:45Z",
+      "active_ips": 421
     }
   ]
 }

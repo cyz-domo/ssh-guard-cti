@@ -130,7 +130,6 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 43.130.230.20,4,high,68,1,ssh-repeat-offender,45,19,JP,日本,东京,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-07,2026-12-07,2026-12-21
 200.222.239.58,4,high,68,1,ssh-repeat-offender,45,19,HK,香港,香港,140227,"Hong Kong Communications International Co., Limited",isp,2026-12-07,2026-12-07,2026-12-21
 103.155.47.50,4,high,68,1,ssh-repeat-offender,45,19,ID,印度尼西亚,,141049,PT Profesional Internet Indonesia,other,2026-12-07,2026-12-07,2026-12-21
-154.125.160.182,4,high,68,1,ssh-repeat-offender,45,47,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-04,2026-12-04,2026-12-18
 43.134.9.62,4,high,68,1,ssh-repeat-offender,44,34,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-06,2026-12-06,2026-12-20
 95.90.13.168,4,high,68,1,ssh-repeat-offender,43,35,DE,德国,福伊赫特,3209,Vodafone GmbH,isp,2026-12-06,2026-12-06,2026-12-20
 66.116.253.148,4,high,68,1,ssh-repeat-offender,43,35,IN,印度,孟买,31898,Oracle Corporation,cloud,2026-11-25,2026-12-06,2026-12-20
