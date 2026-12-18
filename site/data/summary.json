@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:37:58Z",
+  "generated_at": "2026-12-18T18:30:49Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 421,
-    "high": 421,
+    "total": 422,
+    "high": 422,
     "watch": 0,
-    "ipv4": 421,
+    "ipv4": 422,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 421
+      "count": 422
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-18",
       "label": "12-18",
-      "active": 2,
-      "new": 1
+      "active": 3,
+      "new": 2
     }
   ],
   "top_countries": [
@@ -150,6 +150,12 @@
       "high": 29
     },
     {
+      "cc": "KR",
+      "country": "韩国",
+      "count": 28,
+      "high": 28
+    },
+    {
       "cc": "BR",
       "country": "巴西",
       "count": 27,
@@ -158,12 +164,6 @@
     {
       "cc": "ID",
       "country": "印度尼西亚",
-      "count": 27,
-      "high": 27
-    },
-    {
-      "cc": "KR",
-      "country": "韩国",
       "count": 27,
       "high": 27
     },
@@ -326,6 +326,14 @@
       "high": 5
     },
     {
+      "num": 3786,
+      "org": "LG DACOM Corporation",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 4,
+      "high": 4
+    },
+    {
       "num": 24560,
       "org": "Bharti Airtel Ltd., Telemedia Services",
       "type": "isp",
@@ -340,22 +348,14 @@
       "type_label": "云厂商/机房",
       "count": 4,
       "high": 4
-    },
-    {
-      "num": 7713,
-      "org": "PT Telekomunikasi Indonesia",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 4,
-      "high": 4
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 175,
-      "high": 175
+      "count": 176,
+      "high": 176
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-18T12:28:57Z",
-      "active_ips": 421
+      "updated_at": "2026-12-18T18:30:06Z",
+      "active_ips": 422
     }
   ]
 }

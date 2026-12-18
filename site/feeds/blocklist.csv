@@ -394,6 +394,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 103.97.135.244,4,high,67,1,ssh-repeat-offender,14,6,VN,越南,,131414,Long Van Soft Solution JSC,other,2026-12-11,2026-12-11,2026-12-25
 154.94.236.165,4,high,67,1,ssh-repeat-offender,14,6,SC,塞舌尔,,401701,cognetcloud INC,other,2026-12-10,2026-12-10,2026-12-24
 124.222.37.57,4,high,67,1,ssh-repeat-offender,14,12,CN,中国,上海,45090,Shenzhen Tencent Computer Systems Company Limited,cloud,2026-12-09,2026-12-09,2026-12-23
+106.241.54.211,4,high,67,1,ssh-repeat-offender,13,11,KR,韩国,,3786,LG DACOM Corporation,other,2026-12-18,2026-12-18,2027-01-01
 151.60.67.8,4,high,67,1,ssh-repeat-offender,13,11,IT,意大利,都灵,1267,Wind Tre S.p.A.,other,2026-12-17,2026-12-17,2026-12-31
 61.76.38.54,4,high,67,1,ssh-repeat-offender,13,11,KR,韩国,蔚山,4766,Korea Telecom,isp,2026-12-15,2026-12-15,2026-12-29
 4.210.91.174,4,high,67,1,ssh-repeat-offender,13,11,IE,爱尔兰,都柏林,8075,Microsoft Corporation,cloud,2026-12-15,2026-12-15,2026-12-29
