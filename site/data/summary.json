@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:58:59Z",
+  "generated_at": "2026-12-19T18:22:02Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 406,
-    "high": 406,
+    "total": 407,
+    "high": 407,
     "watch": 0,
-    "ipv4": 406,
+    "ipv4": 407,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 406
+      "count": 407
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-19",
       "label": "12-19",
-      "active": 3,
-      "new": 1
+      "active": 4,
+      "new": 2
     }
   ],
   "top_countries": [
@@ -146,8 +146,8 @@
     {
       "cc": "CN",
       "country": "中国",
-      "count": 27,
-      "high": 27
+      "count": 28,
+      "high": 28
     },
     {
       "cc": "BR",
@@ -366,8 +366,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 90,
-      "high": 90
+      "count": 91,
+      "high": 91
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-19T12:27:46Z",
-      "active_ips": 406
+      "updated_at": "2026-12-19T18:21:44Z",
+      "active_ips": 407
     }
   ]
 }

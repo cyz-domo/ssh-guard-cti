@@ -232,6 +232,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 154.125.128.234,4,high,68,1,ssh-repeat-offender,29,22,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-07,2026-12-07,2026-12-21
 129.121.143.26,4,high,68,1,ssh-repeat-offender,29,15,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-07,2026-12-07,2026-12-21
 122.8.154.235,4,high,68,1,ssh-repeat-offender,28,12,TH,泰国,曼谷,136907,HUAWEI CLOUDS,cloud,2026-12-10,2026-12-10,2026-12-24
+124.225.4.88,4,high,68,1,ssh-repeat-offender,27,24,CN,中国,,4134,Chinanet,isp,2026-12-19,2026-12-19,2027-01-02
 202.152.201.166,4,high,68,1,ssh-repeat-offender,27,13,ID,印度尼西亚,巨港,63859,PT. Eka Mas Republik,other,2026-12-15,2026-12-15,2026-12-29
 187.58.73.251,4,high,68,1,ssh-repeat-offender,27,13,BR,巴西,福塔雷萨,18881,TELEFONICA BRASIL S.A,isp,2026-12-13,2026-12-13,2026-12-27
 43.160.246.215,4,high,68,1,ssh-repeat-offender,27,25,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-08,2026-12-09,2026-12-23
