@@ -31,6 +31,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 50.6.207.146,4,high,71,1,ssh-repeat-offender,102,82,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-01,2026-12-09,2026-12-23
 102.210.148.92,4,high,71,1,ssh-repeat-offender,100,74,ZA,南非,约翰内斯堡,328847,THE KONZA TECHNOPOLIS DEVELOPMENT AUTHORITY,other,2026-12-08,2026-12-09,2026-12-23
 59.179.31.238,4,high,71,1,ssh-repeat-offender,100,42,IN,印度,,17813,Mahanagar Telephone Nigam Limited,other,2026-12-08,2026-12-08,2026-12-22
+212.116.232.52,4,high,70,1,ssh-repeat-offender,97,72,KZ,哈萨克斯坦,,48716,PS Internet Company LLP,other,2026-12-20,2026-12-20,2027-01-03
 124.156.205.76,4,high,70,1,ssh-repeat-offender,97,59,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-05,2026-12-08,2026-12-22
 177.11.10.136,4,high,70,1,ssh-repeat-offender,96,40,BR,巴西,,262277,ADV NET SOLUTION INFORMATICA LTDA EPP,other,2026-12-06,2026-12-07,2026-12-21
 156.225.14.74,4,high,70,1,ssh-repeat-offender,94,40,HK,香港,香港,17497,Liasail Global Hongkong Limited,other,2026-12-03,2026-12-08,2026-12-22
