@@ -102,6 +102,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 203.212.9.248,4,high,67,1,ssh-repeat-offender,19,9,CN,中国,,4808,China Unicom Beijing Province Network,isp,2026-12-12,2026-12-12,2026-12-26
 106.75.226.5,4,high,67,1,ssh-repeat-offender,19,7,CN,中国,,17621,China Unicom Shanghai network,isp,2026-12-12,2026-12-12,2026-12-26
 189.238.220.199,4,high,67,1,ssh-repeat-offender,19,17,MX,墨西哥,Centro,8151,UNINET,other,2026-12-09,2026-12-09,2026-12-23
+136.232.11.10,4,high,67,1,ssh-repeat-offender,18,22,IN,印度,,55836,Reliance Jio Infocomm Limited,isp,2026-12-22,2026-12-22,2027-01-05
 182.70.254.196,4,high,67,1,ssh-repeat-offender,18,6,IN,印度,乌贾因,24560,"Bharti Airtel Ltd., Telemedia Services",isp,2026-11-27,2026-12-15,2026-12-29
 14.103.18.123,4,high,67,1,ssh-repeat-offender,18,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-17,2026-12-13,2026-12-27
 201.124.162.162,4,high,67,1,ssh-repeat-offender,18,6,MX,墨西哥,Cuauhtémoc,8151,UNINET,other,2026-12-12,2026-12-12,2026-12-26
