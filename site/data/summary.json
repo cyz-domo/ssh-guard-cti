@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:23:00Z",
+  "generated_at": "2026-12-22T00:21:16Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 277,
-    "high": 277,
-    "watch": 0,
-    "ipv4": 277,
+    "total": 201,
+    "high": 200,
+    "watch": 1,
+    "ipv4": 201,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 151
+    "expired_pruned": 230
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 277
+      "count": 200
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-08",
-      "label": "12-08",
-      "active": 78,
-      "new": 59
-    },
     {
       "date": "2026-12-09",
       "label": "12-09",
@@ -67,7 +61,7 @@
       "date": "2026-12-10",
       "label": "12-10",
       "active": 28,
-      "new": 22
+      "new": 23
     },
     {
       "date": "2026-12-11",
@@ -134,60 +128,54 @@
       "label": "12-21",
       "active": 0,
       "new": 0
+    },
+    {
+      "date": "2026-12-22",
+      "label": "12-22",
+      "active": 2,
+      "new": 2
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 49,
-      "high": 49
+      "count": 37,
+      "high": 37
     },
     {
       "cc": "CN",
       "country": "中国",
-      "count": 26,
-      "high": 26
+      "count": 23,
+      "high": 23
     },
     {
       "cc": "VN",
       "country": "越南",
-      "count": 21,
-      "high": 21
+      "count": 18,
+      "high": 18
     },
     {
       "cc": "ID",
       "country": "印度尼西亚",
-      "count": 21,
-      "high": 21
-    },
-    {
-      "cc": "KR",
-      "country": "韩国",
-      "count": 16,
-      "high": 16
+      "count": 13,
+      "high": 13
     },
     {
       "cc": "SG",
       "country": "新加坡",
-      "count": 16,
-      "high": 16
-    },
-    {
-      "cc": "BR",
-      "country": "巴西",
       "count": 13,
       "high": 13
+    },
+    {
+      "cc": "KR",
+      "country": "韩国",
+      "count": 12,
+      "high": 12
     },
     {
       "cc": "IN",
       "country": "印度",
-      "count": 13,
-      "high": 13
-    },
-    {
-      "cc": "HK",
-      "country": "香港",
       "count": 11,
       "high": 11
     },
@@ -198,34 +186,46 @@
       "high": 8
     },
     {
-      "cc": "FR",
-      "country": "法国",
+      "cc": "BR",
+      "country": "巴西",
       "count": 7,
       "high": 7
     },
     {
       "cc": "NL",
       "country": "荷兰",
-      "count": 5,
-      "high": 5
+      "count": 3,
+      "high": 3
+    },
+    {
+      "cc": "AR",
+      "country": "阿根廷",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "cc": "SN",
+      "country": "塞内加尔",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "cc": "HK",
+      "country": "香港",
+      "count": 3,
+      "high": 3
     },
     {
       "cc": "DE",
       "country": "德国",
-      "count": 4,
-      "high": 4
-    },
-    {
-      "cc": "CO",
-      "country": "哥伦比亚",
-      "count": 4,
-      "high": 4
-    },
-    {
-      "cc": "IR",
-      "country": "伊朗",
       "count": 3,
       "high": 3
+    },
+    {
+      "cc": "BG",
+      "country": "保加利亚",
+      "count": 2,
+      "high": 2
     }
   ],
   "top_asns": [
@@ -234,56 +234,32 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 25,
-      "high": 25
-    },
-    {
-      "num": 132203,
-      "org": "Tencent Building, Kejizhongyi Avenue",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 18,
-      "high": 18
+      "count": 19,
+      "high": 19
     },
     {
       "num": 4766,
       "org": "Korea Telecom",
       "type": "isp",
       "type_label": "运营商/宽带",
-      "count": 11,
-      "high": 11
+      "count": 9,
+      "high": 9
     },
     {
-      "num": 14061,
-      "org": "DigitalOcean, LLC",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 10,
-      "high": 10
-    },
-    {
-      "num": 8075,
-      "org": "Microsoft Corporation",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 10,
-      "high": 10
-    },
-    {
-      "num": 16276,
-      "org": "OVH SAS",
+      "num": 132203,
+      "org": "Tencent Building, Kejizhongyi Avenue",
       "type": "cloud",
       "type_label": "云厂商/机房",
       "count": 9,
       "high": 9
     },
     {
-      "num": 45899,
-      "org": "VNPT Corp",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 8,
-      "high": 8
+      "num": 14061,
+      "org": "DigitalOcean, LLC",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 7,
+      "high": 7
     },
     {
       "num": 8151,
@@ -294,12 +270,20 @@
       "high": 7
     },
     {
-      "num": 150436,
-      "org": "Byteplus Pte. Ltd.",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 5,
-      "high": 5
+      "num": 45899,
+      "org": "VNPT Corp",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 7,
+      "high": 7
+    },
+    {
+      "num": 8075,
+      "org": "Microsoft Corporation",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 6,
+      "high": 6
     },
     {
       "num": 4811,
@@ -318,16 +302,8 @@
       "high": 4
     },
     {
-      "num": 45090,
-      "org": "Shenzhen Tencent Computer Systems Company Limited",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 4,
-      "high": 4
-    },
-    {
-      "num": 7713,
-      "org": "PT Telekomunikasi Indonesia",
+      "num": 150436,
+      "org": "Byteplus Pte. Ltd.",
       "type": "other",
       "type_label": "其他网络",
       "count": 4,
@@ -348,26 +324,50 @@
       "type_label": "运营商/宽带",
       "count": 3,
       "high": 3
+    },
+    {
+      "num": 137718,
+      "org": "Beijing Volcano Engine Technology Co., Ltd.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 45090,
+      "org": "Shenzhen Tencent Computer Systems Company Limited",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 8346,
+      "org": "IDDQD-AS",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 3,
+      "high": 3
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 113,
-      "high": 113
+      "count": 84,
+      "high": 83
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 96,
-      "high": 96
+      "count": 60,
+      "high": 60
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 68,
-      "high": 68
+      "count": 57,
+      "high": 57
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-21T18:22:41Z",
-      "active_ips": 277
+      "updated_at": "2026-12-22T00:20:57Z",
+      "active_ips": 200
     }
   ]
 }
