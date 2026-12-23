@@ -19,6 +19,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 41.214.16.193,4,high,71,1,ssh-repeat-offender,120,58,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-10,2026-12-10,2026-12-24
 50.84.211.204,4,high,71,1,ssh-repeat-offender,118,48,US,美国,达拉斯,11427,Charter Communications Inc,isp,2026-12-10,2026-12-10,2026-12-24
 189.165.28.32,4,high,71,1,ssh-repeat-offender,118,48,MX,墨西哥,普埃布拉,8151,UNINET,other,2026-12-08,2026-12-10,2026-12-24
+159.253.33.234,4,high,71,1,ssh-repeat-offender,108,93,TR,土耳其,,51559,Netinternet Bilisim Teknolojileri AS,other,2026-12-23,2026-12-23,2027-01-06
 36.163.199.22,4,high,71,1,ssh-repeat-offender,108,93,CN,中国,,9808,"China Mobile Communications Group Co., Ltd.",isp,2026-12-17,2026-12-17,2026-12-31
 212.116.232.52,4,high,70,1,ssh-repeat-offender,97,72,KZ,哈萨克斯坦,,48716,PS Internet Company LLP,other,2026-12-20,2026-12-20,2027-01-03
 27.150.188.148,4,high,70,1,ssh-repeat-offender,84,33,CN,中国,,133774,Fuzhou,other,2026-11-11,2026-12-10,2026-12-24
@@ -45,6 +46,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 98.70.48.241,4,high,68,1,ssh-repeat-offender,25,11,IN,印度,浦那,8075,Microsoft Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
 223.223.199.221,4,high,67,1,ssh-repeat-offender,23,11,CN,中国,,9808,"China Mobile Communications Group Co., Ltd.",isp,2026-11-30,2026-12-11,2026-12-25
 122.15.129.26,4,high,67,1,ssh-repeat-offender,23,11,IN,印度,金奈,55410,Vodafone Idea Ltd,isp,2026-12-11,2026-12-11,2026-12-25
+154.124.57.246,4,high,67,1,ssh-repeat-offender,22,13,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
 117.160.67.157,4,high,67,1,ssh-repeat-offender,22,19,CN,中国,,24445,"Henan Mobile Communications Co.,Ltd",isp,2026-12-22,2026-12-22,2027-01-05
 112.197.2.116,4,high,67,1,ssh-repeat-offender,22,8,VN,越南,胡志明市,45543,SaiGon Tourist cable Televition Company,isp,2026-11-17,2026-12-19,2027-01-02
 36.134.203.156,4,high,67,1,ssh-repeat-offender,22,10,CN,中国,,9808,"China Mobile Communications Group Co., Ltd.",isp,2026-12-15,2026-12-15,2026-12-29
@@ -90,6 +92,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 14.103.118.25,4,high,67,1,ssh-repeat-offender,16,6,CN,中国,,4811,China Telecom (Group),isp,2026-11-29,2026-12-17,2026-12-31
 187.194.140.184,4,high,67,1,ssh-repeat-offender,16,6,MX,墨西哥,普埃布拉,8151,UNINET,other,2026-12-14,2026-12-14,2026-12-28
 187.170.231.190,4,high,67,1,ssh-repeat-offender,16,6,MX,墨西哥,Cuauhtémoc,8151,UNINET,other,2026-12-12,2026-12-12,2026-12-26
+154.124.98.231,4,high,67,1,ssh-repeat-offender,15,9,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
 91.92.180.230,4,high,67,1,ssh-repeat-offender,14,11,IR,伊朗,,58224,Iran Telecommunication Company PJS,other,2026-12-15,2026-12-16,2026-12-30
 59.20.220.133,4,high,67,1,ssh-repeat-offender,14,6,KR,韩国,釜山广域市,4766,Korea Telecom,isp,2026-12-15,2026-12-15,2026-12-29
 52.172.177.191,4,high,67,1,ssh-repeat-offender,14,6,IN,印度,浦那,8075,Microsoft Corporation,cloud,2026-12-15,2026-12-15,2026-12-29

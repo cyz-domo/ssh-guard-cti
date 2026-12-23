@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:55:22Z",
+  "generated_at": "2026-12-23T06:25:13Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 177,
-    "high": 176,
+    "total": 180,
+    "high": 179,
     "watch": 1,
-    "ipv4": 177,
+    "ipv4": 180,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 176
+      "count": 179
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-23",
       "label": "12-23",
-      "active": 0,
-      "new": 0
+      "active": 3,
+      "new": 3
     }
   ],
   "top_countries": [
@@ -192,16 +192,22 @@
       "high": 7
     },
     {
+      "cc": "SN",
+      "country": "塞内加尔",
+      "count": 5,
+      "high": 5
+    },
+    {
       "cc": "NL",
       "country": "荷兰",
       "count": 3,
       "high": 3
     },
     {
-      "cc": "SN",
-      "country": "塞内加尔",
-      "count": 3,
-      "high": 3
+      "cc": "TR",
+      "country": "土耳其",
+      "count": 2,
+      "high": 2
     },
     {
       "cc": "JP",
@@ -218,12 +224,6 @@
     {
       "cc": "IR",
       "country": "伊朗",
-      "count": 2,
-      "high": 2
-    },
-    {
-      "cc": "BD",
-      "country": "孟加拉国",
       "count": 2,
       "high": 2
     }
@@ -268,6 +268,14 @@
       "type_label": "其他网络",
       "count": 6,
       "high": 6
+    },
+    {
+      "num": 8346,
+      "org": "IDDQD-AS",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 5,
+      "high": 5
     },
     {
       "num": 8075,
@@ -326,14 +334,6 @@
       "high": 3
     },
     {
-      "num": 8346,
-      "org": "IDDQD-AS",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 3,
-      "high": 3
-    },
-    {
       "num": 1267,
       "org": "Wind Tre S.p.A.",
       "type": "other",
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 72,
-      "high": 71
+      "count": 75,
+      "high": 74
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-23T00:22:50Z",
-      "active_ips": 176
+      "updated_at": "2026-12-23T06:24:36Z",
+      "active_ips": 179
     }
   ]
 }
