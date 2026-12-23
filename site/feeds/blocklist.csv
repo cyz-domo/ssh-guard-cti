@@ -62,6 +62,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 168.167.228.85,4,high,67,1,ssh-repeat-offender,21,13,BW,博茨瓦纳,嘉柏隆里,14988,Botswana Telecommunications Corporation,other,2026-12-01,2026-12-14,2026-12-28
 129.121.147.118,4,high,67,1,ssh-repeat-offender,21,13,SG,新加坡,新加坡,31898,Oracle Corporation,cloud,2026-12-14,2026-12-14,2026-12-28
 202.184.146.96,4,high,67,1,ssh-repeat-offender,21,13,MY,马来西亚,赛城,9930,"TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah A",other,2026-12-13,2026-12-13,2026-12-27
+118.99.106.236,4,high,67,1,ssh-repeat-offender,20,12,ID,印度尼西亚,North Jakarta,17451,BIZNET NETWORKS,other,2026-12-23,2026-12-23,2027-01-06
 220.247.224.226,4,high,67,1,ssh-repeat-offender,20,24,LK,斯里兰卡,,9329,Sri Lanka Telecom Internet,isp,2026-11-19,2026-12-19,2027-01-02
 5.255.99.194,4,high,67,1,ssh-repeat-offender,20,12,NL,荷兰,Dronten,60404,The Infrastructure Group B.V.,other,2026-12-15,2026-12-16,2026-12-30
 101.126.66.30,4,high,67,1,ssh-repeat-offender,20,8,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-11-15,2026-12-16,2026-12-30
@@ -177,6 +178,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 124.156.204.3,4,high,67,1,ssh-repeat-offender,13,11,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-13,2026-12-13,2026-12-27
 104.248.201.187,4,high,67,1,ssh-repeat-offender,13,11,NL,荷兰,阿姆斯特丹,14061,"DigitalOcean, LLC",cloud,2026-12-13,2026-12-13,2026-12-27
 101.47.158.56,4,high,67,1,ssh-repeat-offender,13,11,SG,新加坡,新加坡,150436,Byteplus Pte. Ltd.,other,2026-12-02,2026-12-13,2026-12-27
+101.96.214.98,4,high,67,1,ssh-repeat-offender,12,10,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-23,2026-12-23,2027-01-06
 39.104.64.139,4,high,67,1,ssh-repeat-offender,12,6,CN,中国,北京,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",cloud,2026-11-28,2026-12-22,2027-01-05
 113.89.55.11,4,high,67,1,ssh-repeat-offender,12,10,CN,中国,深圳,4134,Chinanet,isp,2026-12-13,2026-12-13,2026-12-27
 85.155.15.188,4,high,67,1,ssh-repeat-offender,12,6,DE,德国,,199457,SolidCore Hosting LTD,cloud,2026-11-30,2026-12-10,2026-12-24
