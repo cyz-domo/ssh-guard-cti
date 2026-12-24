@@ -20,8 +20,10 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 45.119.81.245,4,high,68,1,ssh-repeat-offender,25,11,VN,越南,,131386,Long Van System Solution JSC,other,2026-12-13,2026-12-13,2026-12-27
 50.6.193.84,4,high,68,1,ssh-repeat-offender,25,11,US,美国,阿什本,31898,Oracle Corporation,cloud,2026-12-12,2026-12-12,2026-12-26
 98.70.48.241,4,high,68,1,ssh-repeat-offender,25,11,IN,印度,浦那,8075,Microsoft Corporation,cloud,2026-12-11,2026-12-11,2026-12-25
+2.57.122.164,4,high,67,1,ssh-repeat-offender,24,11,RO,罗马尼亚,,47890,Unmanaged Ltd,other,2026-12-24,2026-12-24,2027-01-07
 223.223.199.221,4,high,67,1,ssh-repeat-offender,23,11,CN,中国,,9808,"China Mobile Communications Group Co., Ltd.",isp,2026-11-30,2026-12-11,2026-12-25
 122.15.129.26,4,high,67,1,ssh-repeat-offender,23,11,IN,印度,金奈,55410,Vodafone Idea Ltd,isp,2026-12-11,2026-12-11,2026-12-25
+158.51.96.38,4,high,67,1,ssh-repeat-offender,22,20,US,美国,洛杉矶,397270,NetInformatik Inc.,other,2026-12-25,2026-12-25,2027-01-08
 154.124.57.246,4,high,67,1,ssh-repeat-offender,22,13,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
 12.182.212.90,4,high,67,1,ssh-repeat-offender,22,25,US,美国,伍德斯托克,7018,"AT&T Enterprises, LLC",isp,2026-12-23,2026-12-23,2027-01-06
 117.160.67.157,4,high,67,1,ssh-repeat-offender,22,19,CN,中国,,24445,"Henan Mobile Communications Co.,Ltd",isp,2026-12-22,2026-12-22,2027-01-05
