@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:52:40Z",
+  "generated_at": "2026-12-24T00:30:49Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 184,
-    "high": 183,
-    "watch": 1,
-    "ipv4": 184,
+    "total": 157,
+    "high": 154,
+    "watch": 3,
+    "ipv4": 157,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 256
+    "expired_pruned": 286
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 183
+      "count": 155
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-10",
-      "label": "12-10",
-      "active": 28,
-      "new": 23
-    },
     {
       "date": "2026-12-11",
       "label": "12-11",
@@ -134,32 +128,32 @@
       "label": "12-23",
       "active": 7,
       "new": 7
+    },
+    {
+      "date": "2026-12-24",
+      "label": "12-24",
+      "active": 1,
+      "new": 1
     }
   ],
   "top_countries": [
     {
       "cc": "US",
       "country": "美国",
-      "count": 32,
-      "high": 32
+      "count": 29,
+      "high": 29
     },
     {
       "cc": "CN",
       "country": "中国",
-      "count": 25,
-      "high": 25
+      "count": 21,
+      "high": 21
     },
     {
       "cc": "VN",
       "country": "越南",
-      "count": 18,
-      "high": 18
-    },
-    {
-      "cc": "SG",
-      "country": "新加坡",
-      "count": 12,
-      "high": 12
+      "count": 17,
+      "high": 17
     },
     {
       "cc": "IN",
@@ -168,34 +162,40 @@
       "high": 11
     },
     {
-      "cc": "KR",
-      "country": "韩国",
-      "count": 11,
-      "high": 11
-    },
-    {
       "cc": "ID",
       "country": "印度尼西亚",
-      "count": 10,
-      "high": 10
+      "count": 9,
+      "high": 9
+    },
+    {
+      "cc": "KR",
+      "country": "韩国",
+      "count": 9,
+      "high": 9
+    },
+    {
+      "cc": "SG",
+      "country": "新加坡",
+      "count": 8,
+      "high": 8
     },
     {
       "cc": "BR",
       "country": "巴西",
-      "count": 7,
-      "high": 7
+      "count": 6,
+      "high": 5
     },
     {
       "cc": "MX",
       "country": "墨西哥",
-      "count": 7,
-      "high": 7
+      "count": 5,
+      "high": 5
     },
     {
       "cc": "SN",
       "country": "塞内加尔",
-      "count": 5,
-      "high": 5
+      "count": 4,
+      "high": 4
     },
     {
       "cc": "NL",
@@ -216,14 +216,14 @@
       "high": 2
     },
     {
-      "cc": "IT",
-      "country": "意大利",
+      "cc": "IR",
+      "country": "伊朗",
       "count": 2,
       "high": 2
     },
     {
-      "cc": "IR",
-      "country": "伊朗",
+      "cc": "BD",
+      "country": "孟加拉国",
       "count": 2,
       "high": 2
     }
@@ -234,16 +234,8 @@
       "org": "Oracle Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
-      "count": 18,
-      "high": 18
-    },
-    {
-      "num": 4766,
-      "org": "Korea Telecom",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 8,
-      "high": 8
+      "count": 14,
+      "high": 14
     },
     {
       "num": 132203,
@@ -262,20 +254,12 @@
       "high": 7
     },
     {
-      "num": 8151,
-      "org": "UNINET",
-      "type": "other",
-      "type_label": "其他网络",
+      "num": 4766,
+      "org": "Korea Telecom",
+      "type": "isp",
+      "type_label": "运营商/宽带",
       "count": 6,
       "high": 6
-    },
-    {
-      "num": 8346,
-      "org": "IDDQD-AS",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 5,
-      "high": 5
     },
     {
       "num": 8075,
@@ -286,8 +270,16 @@
       "high": 5
     },
     {
-      "num": 137718,
-      "org": "Beijing Volcano Engine Technology Co., Ltd.",
+      "num": 8151,
+      "org": "UNINET",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 5,
+      "high": 5
+    },
+    {
+      "num": 8346,
+      "org": "IDDQD-AS",
       "type": "other",
       "type_label": "其他网络",
       "count": 4,
@@ -342,8 +334,16 @@
       "high": 2
     },
     {
-      "num": 1267,
-      "org": "Wind Tre S.p.A.",
+      "num": 137718,
+      "org": "Beijing Volcano Engine Technology Co., Ltd.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 2,
+      "high": 2
+    },
+    {
+      "num": 58224,
+      "org": "Iran Telecommunication Company PJS",
       "type": "other",
       "type_label": "其他网络",
       "count": 2,
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 78,
-      "high": 77
-    },
-    {
-      "type": "cloud",
-      "label": "云厂商/机房",
-      "count": 53,
-      "high": 53
+      "count": 64,
+      "high": 62
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 53,
-      "high": 53
+      "count": 49,
+      "high": 49
+    },
+    {
+      "type": "cloud",
+      "label": "云厂商/机房",
+      "count": 44,
+      "high": 43
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-23T18:27:08Z",
-      "active_ips": 183
+      "updated_at": "2026-12-24T00:30:06Z",
+      "active_ips": 154
     }
   ]
 }
