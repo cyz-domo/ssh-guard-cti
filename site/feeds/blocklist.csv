@@ -124,6 +124,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 124.156.204.3,4,high,67,1,ssh-repeat-offender,13,11,SG,新加坡,新加坡,132203,"Tencent Building, Kejizhongyi Avenue",cloud,2026-12-13,2026-12-13,2026-12-27
 104.248.201.187,4,high,67,1,ssh-repeat-offender,13,11,NL,荷兰,阿姆斯特丹,14061,"DigitalOcean, LLC",cloud,2026-12-13,2026-12-13,2026-12-27
 101.47.158.56,4,high,67,1,ssh-repeat-offender,13,11,SG,新加坡,新加坡,150436,Byteplus Pte. Ltd.,other,2026-12-02,2026-12-13,2026-12-27
+117.72.84.177,4,high,67,1,ssh-repeat-offender,12,10,CN,中国,,141679,China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch,isp,2026-12-25,2026-12-25,2027-01-08
 101.96.214.98,4,high,67,1,ssh-repeat-offender,12,10,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-23,2026-12-23,2027-01-06
 39.104.64.139,4,high,67,1,ssh-repeat-offender,12,6,CN,中国,北京,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",cloud,2026-11-28,2026-12-22,2027-01-05
 113.89.55.11,4,high,67,1,ssh-repeat-offender,12,10,CN,中国,深圳,4134,Chinanet,isp,2026-12-13,2026-12-13,2026-12-27
