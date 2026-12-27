@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:21:23Z",
+  "generated_at": "2026-12-27T12:25:18Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 65,
-    "high": 65,
+    "total": 67,
+    "high": 67,
     "watch": 0,
-    "ipv4": 65,
+    "ipv4": 67,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 65
+      "count": 67
     }
   ],
   "daily": [
@@ -132,22 +132,22 @@
     {
       "date": "2026-12-27",
       "label": "12-27",
-      "active": 0,
-      "new": 0
+      "active": 2,
+      "new": 2
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 13,
-      "high": 13
+      "count": 14,
+      "high": 14
     },
     {
       "cc": "US",
       "country": "美国",
-      "count": 9,
-      "high": 9
+      "count": 10,
+      "high": 10
     },
     {
       "cc": "KR",
@@ -302,6 +302,22 @@
       "high": 2
     },
     {
+      "num": 11492,
+      "org": "CABLE ONE, INC.",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 38365,
+      "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 213388,
       "org": "Iic Rail Limited",
       "type": "other",
@@ -332,36 +348,20 @@
       "type_label": "运营商/宽带",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 56041,
-      "org": "China Mobile communications corporation",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
-    },
-    {
-      "num": 47890,
-      "org": "Unmanaged Ltd",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 32,
-      "high": 32
+      "count": 33,
+      "high": 33
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 22,
-      "high": 22
+      "count": 23,
+      "high": 23
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-27T06:21:01Z",
-      "active_ips": 65
+      "updated_at": "2026-12-27T12:24:57Z",
+      "active_ips": 67
     }
   ]
 }

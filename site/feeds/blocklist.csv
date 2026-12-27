@@ -5,6 +5,8 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 39.175.51.58,4,high,71,1,ssh-repeat-offender,106,92,CN,中国,,56041,China Mobile communications corporation,isp,2026-12-24,2026-12-24,2027-01-07
 212.116.232.52,4,high,70,1,ssh-repeat-offender,97,72,KZ,哈萨克斯坦,,48716,PS Internet Company LLP,other,2026-12-20,2026-12-20,2027-01-03
 148.135.118.38,4,high,69,1,ssh-repeat-offender,71,49,US,美国,洛杉矶,35916,MULTACOM CORPORATION,other,2026-12-19,2026-12-19,2027-01-02
+67.60.36.204,4,high,68,1,ssh-repeat-offender,33,13,US,美国,普雷斯科特,11492,"CABLE ONE, INC.",isp,2026-12-27,2026-12-27,2027-01-10
+180.76.97.104,4,high,68,1,ssh-repeat-offender,31,20,CN,中国,,38365,"Beijing Baidu Netcom Science and Technology Co., Ltd.",other,2026-12-27,2026-12-27,2027-01-10
 197.221.232.44,4,high,68,1,ssh-repeat-offender,29,17,ZW,津巴布韦,哈拉雷,37204,Telone PVT Ltd,other,2026-12-08,2026-12-15,2026-12-29
 141.95.162.162,4,high,68,1,ssh-repeat-offender,29,15,FR,法国,,16276,OVH SAS,cloud,2026-11-25,2026-12-14,2026-12-28
 124.225.4.88,4,high,68,1,ssh-repeat-offender,27,24,CN,中国,,4134,Chinanet,isp,2026-12-19,2026-12-19,2027-01-02
