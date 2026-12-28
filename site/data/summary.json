@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:16:56Z",
+  "generated_at": "2026-12-28T06:27:56Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 56,
-    "high": 56,
+    "total": 57,
+    "high": 57,
     "watch": 0,
-    "ipv4": 56,
+    "ipv4": 57,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 56
+      "count": 57
     }
   ],
   "daily": [
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-28",
       "label": "12-28",
-      "active": 3,
-      "new": 2
+      "active": 4,
+      "new": 3
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 14,
-      "high": 14
+      "count": 15,
+      "high": 15
     },
     {
       "cc": "US",
@@ -286,6 +286,14 @@
       "high": 2
     },
     {
+      "num": 139220,
+      "org": "Sichuan Chuanxn IDC",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 7922,
       "org": "Comcast Cable Communications, LLC",
       "type": "isp",
@@ -340,22 +348,14 @@
       "type_label": "运营商/宽带",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 141679,
-      "org": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 29,
-      "high": 29
+      "count": 30,
+      "high": 30
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-28T00:27:46Z",
-      "active_ips": 56
+      "updated_at": "2026-12-28T06:27:39Z",
+      "active_ips": 57
     }
   ]
 }
