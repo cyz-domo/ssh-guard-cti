@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:11:50Z",
+  "generated_at": "2026-12-28T00:28:07Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 67,
-    "high": 67,
+    "total": 56,
+    "high": 56,
     "watch": 0,
-    "ipv4": 67,
+    "ipv4": 56,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 384
+    "expired_pruned": 398
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 67
+      "count": 56
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-14",
-      "label": "12-14",
-      "active": 14,
-      "new": 8
-    },
     {
       "date": "2026-12-15",
       "label": "12-15",
@@ -67,7 +61,7 @@
       "date": "2026-12-16",
       "label": "12-16",
       "active": 4,
-      "new": 2
+      "new": 3
     },
     {
       "date": "2026-12-17",
@@ -134,6 +128,12 @@
       "label": "12-27",
       "active": 2,
       "new": 2
+    },
+    {
+      "date": "2026-12-28",
+      "label": "12-28",
+      "active": 3,
+      "new": 2
     }
   ],
   "top_countries": [
@@ -146,8 +146,8 @@
     {
       "cc": "US",
       "country": "美国",
-      "count": 10,
-      "high": 10
+      "count": 8,
+      "high": 8
     },
     {
       "cc": "KR",
@@ -162,22 +162,10 @@
       "high": 5
     },
     {
-      "cc": "ID",
-      "country": "印度尼西亚",
-      "count": 3,
-      "high": 3
-    },
-    {
-      "cc": "VN",
-      "country": "越南",
-      "count": 3,
-      "high": 3
-    },
-    {
       "cc": "MX",
       "country": "墨西哥",
-      "count": 3,
-      "high": 3
+      "count": 2,
+      "high": 2
     },
     {
       "cc": "SN",
@@ -186,8 +174,14 @@
       "high": 2
     },
     {
-      "cc": "SG",
-      "country": "新加坡",
+      "cc": "ID",
+      "country": "印度尼西亚",
+      "count": 2,
+      "high": 2
+    },
+    {
+      "cc": "VN",
+      "country": "越南",
       "count": 2,
       "high": 2
     },
@@ -226,6 +220,12 @@
       "country": "斯里兰卡",
       "count": 1,
       "high": 1
+    },
+    {
+      "cc": "JP",
+      "country": "日本",
+      "count": 1,
+      "high": 1
     }
   ],
   "top_asns": [
@@ -246,20 +246,12 @@
       "high": 3
     },
     {
-      "num": 8075,
-      "org": "Microsoft Corporation",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 3,
-      "high": 3
-    },
-    {
       "num": 8151,
       "org": "UNINET",
       "type": "other",
       "type_label": "其他网络",
-      "count": 3,
-      "high": 3
+      "count": 2,
+      "high": 2
     },
     {
       "num": 8346,
@@ -286,20 +278,28 @@
       "high": 2
     },
     {
-      "num": 132203,
-      "org": "Tencent Building, Kejizhongyi Avenue",
+      "num": 8075,
+      "org": "Microsoft Corporation",
       "type": "cloud",
       "type_label": "云厂商/机房",
       "count": 2,
       "high": 2
     },
     {
-      "num": 31898,
-      "org": "Oracle Corporation",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 2,
-      "high": 2
+      "num": 7922,
+      "org": "Comcast Cable Communications, LLC",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 10439,
+      "org": "CariNet, Inc.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
     },
     {
       "num": 11492,
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 33,
-      "high": 33
+      "count": 29,
+      "high": 29
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 23,
-      "high": 23
+      "count": 22,
+      "high": 22
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 11,
-      "high": 11
+      "count": 5,
+      "high": 5
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-27T18:20:27Z",
-      "active_ips": 67
+      "updated_at": "2026-12-28T00:27:46Z",
+      "active_ips": 56
     }
   ]
 }
