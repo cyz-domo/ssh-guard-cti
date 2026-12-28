@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:27:56Z",
+  "generated_at": "2026-12-28T12:26:22Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 57,
-    "high": 57,
+    "total": 59,
+    "high": 59,
     "watch": 0,
-    "ipv4": 57,
+    "ipv4": 59,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 57
+      "count": 59
     }
   ],
   "daily": [
@@ -67,7 +67,7 @@
       "date": "2026-12-17",
       "label": "12-17",
       "active": 3,
-      "new": 2
+      "new": 3
     },
     {
       "date": "2026-12-18",
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-28",
       "label": "12-28",
-      "active": 4,
-      "new": 3
+      "active": 6,
+      "new": 4
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 15,
-      "high": 15
+      "count": 16,
+      "high": 16
     },
     {
       "cc": "US",
@@ -164,6 +164,12 @@
     {
       "cc": "MX",
       "country": "墨西哥",
+      "count": 2,
+      "high": 2
+    },
+    {
+      "cc": "IR",
+      "country": "伊朗",
       "count": 2,
       "high": 2
     },
@@ -220,15 +226,17 @@
       "country": "斯里兰卡",
       "count": 1,
       "high": 1
-    },
-    {
-      "cc": "JP",
-      "country": "日本",
-      "count": 1,
-      "high": 1
     }
   ],
   "top_asns": [
+    {
+      "num": 137718,
+      "org": "Beijing Volcano Engine Technology Co., Ltd.",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 4,
+      "high": 4
+    },
     {
       "num": 4766,
       "org": "Korea Telecom",
@@ -236,14 +244,6 @@
       "type_label": "运营商/宽带",
       "count": 4,
       "high": 4
-    },
-    {
-      "num": 137718,
-      "org": "Beijing Volcano Engine Technology Co., Ltd.",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 3,
-      "high": 3
     },
     {
       "num": 8151,
@@ -310,6 +310,14 @@
       "high": 1
     },
     {
+      "num": 208137,
+      "org": "Feo Prest SRL",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 11492,
       "org": "CABLE ONE, INC.",
       "type": "isp",
@@ -340,22 +348,14 @@
       "type_label": "其他网络",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 134756,
-      "org": "CHINANET Nanjing Jishan IDC network",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 30,
-      "high": 30
+      "count": 32,
+      "high": 32
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-28T06:27:39Z",
-      "active_ips": 57
+      "updated_at": "2026-12-28T12:25:49Z",
+      "active_ips": 59
     }
   ]
 }
