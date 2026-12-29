@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:59:34Z",
+  "generated_at": "2026-12-29T12:24:33Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 42,
-    "high": 42,
+    "total": 43,
+    "high": 43,
     "watch": 0,
-    "ipv4": 42,
+    "ipv4": 43,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 42
+      "count": 43
     }
   ],
   "daily": [
@@ -132,7 +132,7 @@
     {
       "date": "2026-12-29",
       "label": "12-29",
-      "active": 1,
+      "active": 2,
       "new": 0
     }
   ],
@@ -166,6 +166,12 @@
       "country": "印度",
       "count": 2,
       "high": 2
+    },
+    {
+      "cc": "BG",
+      "country": "保加利亚",
+      "count": 1,
+      "high": 1
     },
     {
       "cc": "MX",
@@ -220,12 +226,6 @@
       "country": "日本",
       "count": 1,
       "high": 1
-    },
-    {
-      "cc": "KR",
-      "country": "韩国",
-      "count": 1,
-      "high": 1
     }
   ],
   "top_asns": [
@@ -252,6 +252,14 @@
       "type_label": "其他网络",
       "count": 2,
       "high": 2
+    },
+    {
+      "num": 216014,
+      "org": "BestDC Limited",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
     },
     {
       "num": 139220,
@@ -340,22 +348,14 @@
       "type_label": "运营商/宽带",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 47890,
-      "org": "Unmanaged Ltd",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 25,
-      "high": 25
+      "count": 26,
+      "high": 26
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-29T06:23:48Z",
-      "active_ips": 42
+      "updated_at": "2026-12-29T12:24:14Z",
+      "active_ips": 43
     }
   ]
 }

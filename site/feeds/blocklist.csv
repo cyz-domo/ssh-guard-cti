@@ -18,6 +18,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 117.160.67.157,4,high,67,1,ssh-repeat-offender,22,19,CN,中国,,24445,"Henan Mobile Communications Co.,Ltd",isp,2026-12-22,2026-12-22,2027-01-05
 112.197.2.116,4,high,67,1,ssh-repeat-offender,22,8,VN,越南,胡志明市,45543,SaiGon Tourist cable Televition Company,isp,2026-11-17,2026-12-19,2027-01-02
 111.238.174.6,4,high,67,1,ssh-repeat-offender,21,13,JP,日本,Shakujiimachi,2516,KDDI CORPORATION,isp,2026-11-30,2026-12-18,2027-01-01
+193.47.62.147,4,high,67,1,ssh-repeat-offender,20,9,BG,保加利亚,,216014,BestDC Limited,other,2026-12-01,2026-12-29,2027-01-12
 118.99.106.236,4,high,67,1,ssh-repeat-offender,20,12,ID,印度尼西亚,North Jakarta,17451,BIZNET NETWORKS,other,2026-12-23,2026-12-23,2027-01-06
 220.247.224.226,4,high,67,1,ssh-repeat-offender,20,24,LK,斯里兰卡,,9329,Sri Lanka Telecom Internet,isp,2026-11-19,2026-12-19,2027-01-02
 5.255.99.194,4,high,67,1,ssh-repeat-offender,20,12,NL,荷兰,Dronten,60404,The Infrastructure Group B.V.,other,2026-12-15,2026-12-16,2026-12-30
