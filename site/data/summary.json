@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:22:50Z",
+  "generated_at": "2026-12-29T00:28:40Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 59,
-    "high": 59,
+    "total": 42,
+    "high": 42,
     "watch": 0,
-    "ipv4": 59,
+    "ipv4": 42,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 398
+    "expired_pruned": 416
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 59
+      "count": 42
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-15",
-      "label": "12-15",
-      "active": 18,
-      "new": 12
-    },
     {
       "date": "2026-12-16",
       "label": "12-16",
@@ -134,38 +128,26 @@
       "label": "12-28",
       "active": 6,
       "new": 4
+    },
+    {
+      "date": "2026-12-29",
+      "label": "12-29",
+      "active": 1,
+      "new": 0
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 16,
-      "high": 16
+      "count": 15,
+      "high": 15
     },
     {
       "cc": "US",
       "country": "美国",
       "count": 8,
       "high": 8
-    },
-    {
-      "cc": "KR",
-      "country": "韩国",
-      "count": 6,
-      "high": 6
-    },
-    {
-      "cc": "IN",
-      "country": "印度",
-      "count": 5,
-      "high": 5
-    },
-    {
-      "cc": "MX",
-      "country": "墨西哥",
-      "count": 2,
-      "high": 2
     },
     {
       "cc": "IR",
@@ -180,22 +162,16 @@
       "high": 2
     },
     {
-      "cc": "ID",
-      "country": "印度尼西亚",
+      "cc": "IN",
+      "country": "印度",
       "count": 2,
       "high": 2
     },
     {
-      "cc": "VN",
-      "country": "越南",
-      "count": 2,
-      "high": 2
-    },
-    {
-      "cc": "BD",
-      "country": "孟加拉国",
-      "count": 2,
-      "high": 2
+      "cc": "MX",
+      "country": "墨西哥",
+      "count": 1,
+      "high": 1
     },
     {
       "cc": "DE",
@@ -216,14 +192,38 @@
       "high": 1
     },
     {
+      "cc": "ID",
+      "country": "印度尼西亚",
+      "count": 1,
+      "high": 1
+    },
+    {
       "cc": "KZ",
       "country": "哈萨克斯坦",
       "count": 1,
       "high": 1
     },
     {
+      "cc": "VN",
+      "country": "越南",
+      "count": 1,
+      "high": 1
+    },
+    {
       "cc": "LK",
       "country": "斯里兰卡",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "cc": "JP",
+      "country": "日本",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "cc": "KR",
+      "country": "韩国",
       "count": 1,
       "high": 1
     }
@@ -238,18 +238,10 @@
       "high": 4
     },
     {
-      "num": 4766,
-      "org": "Korea Telecom",
+      "num": 7922,
+      "org": "Comcast Cable Communications, LLC",
       "type": "isp",
       "type_label": "运营商/宽带",
-      "count": 4,
-      "high": 4
-    },
-    {
-      "num": 8151,
-      "org": "UNINET",
-      "type": "other",
-      "type_label": "其他网络",
       "count": 2,
       "high": 2
     },
@@ -262,30 +254,6 @@
       "high": 2
     },
     {
-      "num": 9808,
-      "org": "China Mobile Communications Group Co., Ltd.",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 2,
-      "high": 2
-    },
-    {
-      "num": 24560,
-      "org": "Bharti Airtel Ltd., Telemedia Services",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 2,
-      "high": 2
-    },
-    {
-      "num": 8075,
-      "org": "Microsoft Corporation",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 2,
-      "high": 2
-    },
-    {
       "num": 139220,
       "org": "Sichuan Chuanxn IDC",
       "type": "other",
@@ -294,10 +262,10 @@
       "high": 1
     },
     {
-      "num": 7922,
-      "org": "Comcast Cable Communications, LLC",
-      "type": "isp",
-      "type_label": "运营商/宽带",
+      "num": 8151,
+      "org": "UNINET",
+      "type": "other",
+      "type_label": "其他网络",
       "count": 1,
       "high": 1
     },
@@ -348,26 +316,58 @@
       "type_label": "其他网络",
       "count": 1,
       "high": 1
+    },
+    {
+      "num": 134756,
+      "org": "CHINANET Nanjing Jishan IDC network",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 141679,
+      "org": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 56041,
+      "org": "China Mobile communications corporation",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 47890,
+      "org": "Unmanaged Ltd",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 32,
-      "high": 32
+      "count": 25,
+      "high": 25
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 22,
-      "high": 22
+      "count": 15,
+      "high": 15
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 5,
-      "high": 5
+      "count": 2,
+      "high": 2
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-28T18:24:41Z",
-      "active_ips": 59
+      "updated_at": "2026-12-29T00:28:20Z",
+      "active_ips": 42
     }
   ]
 }
