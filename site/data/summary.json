@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:54:25Z",
+  "generated_at": "2026-12-30T00:24:56Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 43,
-    "high": 43,
+    "total": 40,
+    "high": 40,
     "watch": 0,
-    "ipv4": 43,
+    "ipv4": 40,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 416
+    "expired_pruned": 420
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 43
+      "count": 40
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-16",
-      "label": "12-16",
-      "active": 4,
-      "new": 3
-    },
     {
       "date": "2026-12-17",
       "label": "12-17",
@@ -134,26 +128,26 @@
       "label": "12-29",
       "active": 2,
       "new": 0
+    },
+    {
+      "date": "2026-12-30",
+      "label": "12-30",
+      "active": 1,
+      "new": 1
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 15,
-      "high": 15
+      "count": 14,
+      "high": 14
     },
     {
       "cc": "US",
       "country": "美国",
       "count": 8,
       "high": 8
-    },
-    {
-      "cc": "IR",
-      "country": "伊朗",
-      "count": 2,
-      "high": 2
     },
     {
       "cc": "SN",
@@ -168,6 +162,12 @@
       "high": 2
     },
     {
+      "cc": "SG",
+      "country": "新加坡",
+      "count": 1,
+      "high": 1
+    },
+    {
       "cc": "BG",
       "country": "保加利亚",
       "count": 1,
@@ -176,6 +176,12 @@
     {
       "cc": "MX",
       "country": "墨西哥",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "cc": "IR",
+      "country": "伊朗",
       "count": 1,
       "high": 1
     },
@@ -220,12 +226,6 @@
       "country": "斯里兰卡",
       "count": 1,
       "high": 1
-    },
-    {
-      "cc": "JP",
-      "country": "日本",
-      "count": 1,
-      "high": 1
     }
   ],
   "top_asns": [
@@ -234,8 +234,16 @@
       "org": "Beijing Volcano Engine Technology Co., Ltd.",
       "type": "other",
       "type_label": "其他网络",
-      "count": 4,
-      "high": 4
+      "count": 3,
+      "high": 3
+    },
+    {
+      "num": 14061,
+      "org": "DigitalOcean, LLC",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 2,
+      "high": 2
     },
     {
       "num": 7922,
@@ -340,22 +348,14 @@
       "type_label": "运营商/宽带",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 56041,
-      "org": "China Mobile communications corporation",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 26,
-      "high": 26
+      "count": 22,
+      "high": 22
     },
     {
       "type": "isp",
@@ -366,8 +366,8 @@
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 2,
-      "high": 2
+      "count": 3,
+      "high": 3
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-29T18:21:47Z",
-      "active_ips": 43
+      "updated_at": "2026-12-30T00:24:36Z",
+      "active_ips": 40
     }
   ]
 }
