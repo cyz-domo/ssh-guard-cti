@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:29:29Z",
+  "generated_at": "2026-12-31T18:28:16Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 41,
-    "high": 41,
+    "total": 44,
+    "high": 44,
     "watch": 0,
-    "ipv4": 41,
+    "ipv4": 44,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 41
+      "count": 44
     }
   ],
   "daily": [
@@ -109,7 +109,7 @@
       "date": "2026-12-27",
       "label": "12-27",
       "active": 2,
-      "new": 2
+      "new": 3
     },
     {
       "date": "2026-12-28",
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-31",
       "label": "12-31",
-      "active": 4,
-      "new": 4
+      "active": 6,
+      "new": 6
     }
   ],
   "top_countries": [
@@ -150,22 +150,28 @@
       "high": 8
     },
     {
+      "cc": "VN",
+      "country": "越南",
+      "count": 4,
+      "high": 4
+    },
+    {
       "cc": "IN",
       "country": "印度",
       "count": 3,
       "high": 3
     },
     {
-      "cc": "VN",
-      "country": "越南",
-      "count": 2,
-      "high": 2
-    },
-    {
       "cc": "SN",
       "country": "塞内加尔",
       "count": 2,
       "high": 2
+    },
+    {
+      "cc": "FR",
+      "country": "法国",
+      "count": 1,
+      "high": 1
     },
     {
       "cc": "BR",
@@ -220,12 +226,6 @@
       "country": "印度尼西亚",
       "count": 1,
       "high": 1
-    },
-    {
-      "cc": "KZ",
-      "country": "哈萨克斯坦",
-      "count": 1,
-      "high": 1
     }
   ],
   "top_asns": [
@@ -236,6 +236,14 @@
       "type_label": "其他网络",
       "count": 3,
       "high": 3
+    },
+    {
+      "num": 24086,
+      "org": "Viettel Corporation",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 2,
+      "high": 2
     },
     {
       "num": 14061,
@@ -262,6 +270,14 @@
       "high": 2
     },
     {
+      "num": 16276,
+      "org": "OVH SAS",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 134420,
       "org": "Chongqing Telecom",
       "type": "isp",
@@ -270,8 +286,8 @@
       "high": 1
     },
     {
-      "num": 24086,
-      "org": "Viettel Corporation",
+      "num": 7552,
+      "org": "Viettel Group",
       "type": "isp",
       "type_label": "运营商/宽带",
       "count": 1,
@@ -332,22 +348,6 @@
       "type_label": "其他网络",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 11492,
-      "org": "CABLE ONE, INC.",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
-    },
-    {
-      "num": 38365,
-      "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
@@ -360,14 +360,14 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 16,
-      "high": 16
+      "count": 18,
+      "high": 18
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 3,
-      "high": 3
+      "count": 4,
+      "high": 4
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-31T12:28:17Z",
-      "active_ips": 41
+      "updated_at": "2026-12-31T18:27:44Z",
+      "active_ips": 44
     }
   ]
 }
