@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:35:30Z",
+  "generated_at": "2026-12-31T00:23:42Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 40,
-    "high": 40,
+    "total": 37,
+    "high": 37,
     "watch": 0,
-    "ipv4": 40,
+    "ipv4": 37,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 420
+    "expired_pruned": 423
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 40
+      "count": 37
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-17",
-      "label": "12-17",
-      "active": 3,
-      "new": 3
-    },
     {
       "date": "2026-12-18",
       "label": "12-18",
@@ -134,14 +128,20 @@
       "label": "12-30",
       "active": 1,
       "new": 1
+    },
+    {
+      "date": "2026-12-31",
+      "label": "12-31",
+      "active": 0,
+      "new": 0
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 14,
-      "high": 14
+      "count": 12,
+      "high": 12
     },
     {
       "cc": "US",
@@ -354,14 +354,14 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 22,
-      "high": 22
+      "count": 21,
+      "high": 21
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 15,
-      "high": 15
+      "count": 13,
+      "high": 13
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-30T18:24:06Z",
-      "active_ips": 40
+      "updated_at": "2026-12-31T00:23:22Z",
+      "active_ips": 37
     }
   ]
 }
