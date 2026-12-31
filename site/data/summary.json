@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:30:23Z",
+  "generated_at": "2026-12-31T12:28:31Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 39,
-    "high": 39,
+    "total": 41,
+    "high": 41,
     "watch": 0,
-    "ipv4": 39,
+    "ipv4": 41,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 39
+      "count": 41
     }
   ],
   "daily": [
@@ -132,16 +132,16 @@
     {
       "date": "2026-12-31",
       "label": "12-31",
-      "active": 2,
-      "new": 2
+      "active": 4,
+      "new": 4
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 12,
-      "high": 12
+      "count": 13,
+      "high": 13
     },
     {
       "cc": "US",
@@ -166,6 +166,12 @@
       "country": "塞内加尔",
       "count": 2,
       "high": 2
+    },
+    {
+      "cc": "BR",
+      "country": "巴西",
+      "count": 1,
+      "high": 1
     },
     {
       "cc": "SG",
@@ -220,12 +226,6 @@
       "country": "哈萨克斯坦",
       "count": 1,
       "high": 1
-    },
-    {
-      "cc": "LK",
-      "country": "斯里兰卡",
-      "count": 1,
-      "high": 1
     }
   ],
   "top_asns": [
@@ -262,8 +262,24 @@
       "high": 2
     },
     {
+      "num": 134420,
+      "org": "Chongqing Telecom",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 24086,
       "org": "Viettel Corporation",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 27699,
+      "org": "TELEFONICA BRASIL S.A",
       "type": "isp",
       "type_label": "运营商/宽带",
       "count": 1,
@@ -332,22 +348,6 @@
       "type_label": "其他网络",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 213388,
-      "org": "Iic Rail Limited",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
-    },
-    {
-      "num": 397270,
-      "org": "NetInformatik Inc.",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
@@ -360,8 +360,8 @@
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 14,
-      "high": 14
+      "count": 16,
+      "high": 16
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-31T06:30:04Z",
-      "active_ips": 39
+      "updated_at": "2026-12-31T12:28:17Z",
+      "active_ips": 41
     }
   ]
 }

@@ -1,4 +1,5 @@
 ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,city,asn,org,provider_type,first_day,last_day,expires_day
+219.153.106.29,4,high,71,1,ssh-repeat-offender,108,93,CN,中国,,134420,Chongqing Telecom,isp,2026-12-31,2026-12-31,2027-01-14
 220.170.112.22,4,high,71,1,ssh-repeat-offender,108,93,CN,中国,,63838,Hengyang,other,2026-12-23,2026-12-23,2027-01-06
 159.253.33.234,4,high,71,1,ssh-repeat-offender,108,93,TR,土耳其,,51559,Netinternet Bilisim Teknolojileri AS,other,2026-12-23,2026-12-23,2027-01-06
 39.175.51.58,4,high,71,1,ssh-repeat-offender,106,92,CN,中国,,56041,China Mobile communications corporation,isp,2026-12-24,2026-12-24,2027-01-07
@@ -27,6 +28,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 188.166.215.154,4,high,67,1,ssh-repeat-offender,18,7,SG,新加坡,新加坡,14061,"DigitalOcean, LLC",cloud,2026-12-30,2026-12-30,2027-01-13
 136.232.11.10,4,high,67,1,ssh-repeat-offender,18,22,IN,印度,,55836,Reliance Jio Infocomm Limited,isp,2026-12-22,2026-12-22,2027-01-05
 182.237.13.208,4,high,67,1,ssh-repeat-offender,17,20,IN,印度,艾哈迈达巴德,45916,Gujarat Telelink Pvt Ltd,other,2026-12-22,2026-12-22,2027-01-05
+191.205.86.67,4,high,67,1,ssh-repeat-offender,16,7,BR,巴西,坎皮纳斯,27699,TELEFONICA BRASIL S.A,isp,2026-12-31,2026-12-31,2027-01-14
 101.96.193.183,4,high,67,1,ssh-repeat-offender,15,12,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-16,2026-12-25,2027-01-08
 154.124.98.231,4,high,67,1,ssh-repeat-offender,15,9,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
 121.229.202.143,4,high,67,1,ssh-repeat-offender,14,11,CN,中国,,134756,CHINANET Nanjing Jishan IDC network,isp,2026-12-25,2026-12-25,2027-01-08
