@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:11:32Z",
+  "generated_at": "2026-12-31T06:30:23Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 37,
-    "high": 37,
+    "total": 39,
+    "high": 39,
     "watch": 0,
-    "ipv4": 37,
+    "ipv4": 39,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 37
+      "count": 39
     }
   ],
   "daily": [
@@ -132,8 +132,8 @@
     {
       "date": "2026-12-31",
       "label": "12-31",
-      "active": 0,
-      "new": 0
+      "active": 2,
+      "new": 2
     }
   ],
   "top_countries": [
@@ -150,14 +150,20 @@
       "high": 8
     },
     {
-      "cc": "SN",
-      "country": "塞内加尔",
+      "cc": "IN",
+      "country": "印度",
+      "count": 3,
+      "high": 3
+    },
+    {
+      "cc": "VN",
+      "country": "越南",
       "count": 2,
       "high": 2
     },
     {
-      "cc": "IN",
-      "country": "印度",
+      "cc": "SN",
+      "country": "塞内加尔",
       "count": 2,
       "high": 2
     },
@@ -216,12 +222,6 @@
       "high": 1
     },
     {
-      "cc": "VN",
-      "country": "越南",
-      "count": 1,
-      "high": 1
-    },
-    {
       "cc": "LK",
       "country": "斯里兰卡",
       "count": 1,
@@ -260,6 +260,22 @@
       "type_label": "其他网络",
       "count": 2,
       "high": 2
+    },
+    {
+      "num": 24086,
+      "org": "Viettel Corporation",
+      "type": "isp",
+      "type_label": "运营商/宽带",
+      "count": 1,
+      "high": 1
+    },
+    {
+      "num": 152523,
+      "org": "BLAZING BULLET PRIVATE LIMITED",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 1,
+      "high": 1
     },
     {
       "num": 216014,
@@ -332,36 +348,20 @@
       "type_label": "其他网络",
       "count": 1,
       "high": 1
-    },
-    {
-      "num": 134756,
-      "org": "CHINANET Nanjing Jishan IDC network",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
-    },
-    {
-      "num": 141679,
-      "org": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
-      "type": "isp",
-      "type_label": "运营商/宽带",
-      "count": 1,
-      "high": 1
     }
   ],
   "provider_types": [
     {
       "type": "other",
       "label": "其他网络",
-      "count": 21,
-      "high": 21
+      "count": 22,
+      "high": 22
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 13,
-      "high": 13
+      "count": 14,
+      "high": 14
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-31T00:23:22Z",
-      "active_ips": 37
+      "updated_at": "2026-12-31T06:30:04Z",
+      "active_ips": 39
     }
   ]
 }
