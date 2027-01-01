@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:46:13Z",
+  "generated_at": "2027-01-01T12:26:00Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,10 +8,10 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 42,
-    "high": 42,
+    "total": 43,
+    "high": 43,
     "watch": 0,
-    "ipv4": 42,
+    "ipv4": 43,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
@@ -47,7 +47,7 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 42
+      "count": 43
     }
   ],
   "daily": [
@@ -97,7 +97,7 @@
       "date": "2026-12-26",
       "label": "12-26",
       "active": 1,
-      "new": 0
+      "new": 1
     },
     {
       "date": "2026-12-27",
@@ -132,7 +132,7 @@
     {
       "date": "2027-01-01",
       "label": "01-01",
-      "active": 2,
+      "active": 3,
       "new": 1
     }
   ],
@@ -162,6 +162,12 @@
       "high": 3
     },
     {
+      "cc": "MX",
+      "country": "墨西哥",
+      "count": 2,
+      "high": 2
+    },
+    {
       "cc": "SN",
       "country": "塞内加尔",
       "count": 2,
@@ -188,12 +194,6 @@
     {
       "cc": "BG",
       "country": "保加利亚",
-      "count": 1,
-      "high": 1
-    },
-    {
-      "cc": "MX",
-      "country": "墨西哥",
       "count": 1,
       "high": 1
     },
@@ -236,6 +236,14 @@
       "type_label": "其他网络",
       "count": 3,
       "high": 3
+    },
+    {
+      "num": 8151,
+      "org": "UNINET",
+      "type": "other",
+      "type_label": "其他网络",
+      "count": 2,
+      "high": 2
     },
     {
       "num": 37963,
@@ -334,14 +342,6 @@
       "high": 1
     },
     {
-      "num": 8151,
-      "org": "UNINET",
-      "type": "other",
-      "type_label": "其他网络",
-      "count": 1,
-      "high": 1
-    },
-    {
       "num": 10439,
       "org": "CariNet, Inc.",
       "type": "other",
@@ -354,8 +354,8 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 21,
-      "high": 21
+      "count": 22,
+      "high": 22
     },
     {
       "type": "isp",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2027-01-01T06:30:00Z",
-      "active_ips": 42
+      "updated_at": "2027-01-01T12:25:44Z",
+      "active_ips": 43
     }
   ]
 }
