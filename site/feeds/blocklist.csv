@@ -20,14 +20,12 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 12.182.212.90,4,high,67,1,ssh-repeat-offender,22,25,US,美国,伍德斯托克,7018,"AT&T Enterprises, LLC",isp,2026-12-23,2026-12-23,2027-01-06
 117.160.67.157,4,high,67,1,ssh-repeat-offender,22,19,CN,中国,,24445,"Henan Mobile Communications Co.,Ltd",isp,2026-12-22,2026-12-22,2027-01-05
 112.197.2.116,4,high,67,1,ssh-repeat-offender,22,8,VN,越南,胡志明市,45543,SaiGon Tourist cable Televition Company,isp,2026-11-17,2026-12-19,2027-01-02
-111.238.174.6,4,high,67,1,ssh-repeat-offender,21,13,JP,日本,Shakujiimachi,2516,KDDI CORPORATION,isp,2026-11-30,2026-12-18,2027-01-01
 193.47.62.147,4,high,67,1,ssh-repeat-offender,20,9,BG,保加利亚,,216014,BestDC Limited,other,2026-12-01,2026-12-29,2027-01-12
 118.99.106.236,4,high,67,1,ssh-repeat-offender,20,12,ID,印度尼西亚,North Jakarta,17451,BIZNET NETWORKS,other,2026-12-23,2026-12-23,2027-01-06
 220.247.224.226,4,high,67,1,ssh-repeat-offender,20,24,LK,斯里兰卡,,9329,Sri Lanka Telecom Internet,isp,2026-11-19,2026-12-19,2027-01-02
 51.68.151.167,4,high,67,1,ssh-repeat-offender,19,9,FR,法国,,16276,OVH SAS,cloud,2026-12-27,2027-01-01,2027-01-15
 74.94.234.151,4,high,67,1,ssh-repeat-offender,19,9,US,美国,West Bloomfield,7922,"Comcast Cable Communications, LLC",isp,2026-11-30,2026-12-29,2027-01-12
 118.145.114.113,4,high,67,1,ssh-repeat-offender,19,7,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-28,2026-12-28,2027-01-11
-159.223.97.218,4,high,67,1,ssh-repeat-offender,19,9,US,美国,北伯根,14061,"DigitalOcean, LLC",cloud,2026-12-18,2026-12-18,2027-01-01
 188.166.215.154,4,high,67,1,ssh-repeat-offender,18,7,SG,新加坡,新加坡,14061,"DigitalOcean, LLC",cloud,2026-12-30,2026-12-30,2027-01-13
 136.232.11.10,4,high,67,1,ssh-repeat-offender,18,22,IN,印度,,55836,Reliance Jio Infocomm Limited,isp,2026-12-22,2026-12-22,2027-01-05
 182.237.13.208,4,high,67,1,ssh-repeat-offender,17,20,IN,印度,艾哈迈达巴德,45916,Gujarat Telelink Pvt Ltd,other,2026-12-22,2026-12-22,2027-01-05
@@ -36,7 +34,6 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 154.124.98.231,4,high,67,1,ssh-repeat-offender,15,9,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
 121.229.202.143,4,high,67,1,ssh-repeat-offender,14,11,CN,中国,,134756,CHINANET Nanjing Jishan IDC network,isp,2026-12-25,2026-12-25,2027-01-08
 217.217.213.56,4,high,67,1,ssh-repeat-offender,13,12,IN,印度,,152523,BLAZING BULLET PRIVATE LIMITED,other,2026-12-31,2026-12-31,2027-01-14
-106.241.54.211,4,high,67,1,ssh-repeat-offender,13,11,KR,韩国,,3786,LG DACOM Corporation,other,2026-12-18,2026-12-18,2027-01-01
 66.240.192.82,4,high,67,1,ssh-repeat-offender,12,6,US,美国,,10439,"CariNet, Inc.",other,2026-12-16,2026-12-28,2027-01-11
 213.177.179.80,4,high,67,1,ssh-repeat-offender,12,6,IR,伊朗,,208137,Feo Prest SRL,other,2026-12-17,2026-12-28,2027-01-11
 77.90.185.226,4,high,67,1,ssh-repeat-offender,12,6,DE,德国,,213388,Iic Rail Limited,other,2026-12-13,2026-12-26,2027-01-09

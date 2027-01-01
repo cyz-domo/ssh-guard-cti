@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:31:13Z",
+  "generated_at": "2027-01-01T00:29:15Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 44,
-    "high": 44,
+    "total": 41,
+    "high": 41,
     "watch": 0,
-    "ipv4": 44,
+    "ipv4": 41,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 423
+    "expired_pruned": 426
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 44
+      "count": 41
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-18",
-      "label": "12-18",
-      "active": 3,
-      "new": 2
-    },
     {
       "date": "2026-12-19",
       "label": "12-19",
@@ -134,6 +128,12 @@
       "label": "12-31",
       "active": 6,
       "new": 6
+    },
+    {
+      "date": "2027-01-01",
+      "label": "01-01",
+      "active": 1,
+      "new": 0
     }
   ],
   "top_countries": [
@@ -146,8 +146,8 @@
     {
       "cc": "US",
       "country": "美国",
-      "count": 8,
-      "high": 8
+      "count": 7,
+      "high": 7
     },
     {
       "cc": "VN",
@@ -246,14 +246,6 @@
       "high": 2
     },
     {
-      "num": 14061,
-      "org": "DigitalOcean, LLC",
-      "type": "cloud",
-      "type_label": "云厂商/机房",
-      "count": 2,
-      "high": 2
-    },
-    {
       "num": 7922,
       "org": "Comcast Cable Communications, LLC",
       "type": "isp",
@@ -310,6 +302,14 @@
       "high": 1
     },
     {
+      "num": 14061,
+      "org": "DigitalOcean, LLC",
+      "type": "cloud",
+      "type_label": "云厂商/机房",
+      "count": 1,
+      "high": 1
+    },
+    {
       "num": 216014,
       "org": "BestDC Limited",
       "type": "other",
@@ -354,20 +354,20 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 22,
-      "high": 22
+      "count": 21,
+      "high": 21
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 18,
-      "high": 18
+      "count": 17,
+      "high": 17
     },
     {
       "type": "cloud",
       "label": "云厂商/机房",
-      "count": 4,
-      "high": 4
+      "count": 3,
+      "high": 3
     }
   ],
   "nodes": [
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2026-12-31T18:27:44Z",
-      "active_ips": 44
+      "updated_at": "2027-01-01T00:28:50Z",
+      "active_ips": 41
     }
   ]
 }
