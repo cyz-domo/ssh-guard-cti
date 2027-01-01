@@ -32,6 +32,7 @@ ip,version,tier,confidence,nodes,scenarios,score,events,country_code,country,cit
 191.205.86.67,4,high,67,1,ssh-repeat-offender,16,7,BR,巴西,坎皮纳斯,27699,TELEFONICA BRASIL S.A,isp,2026-12-31,2026-12-31,2027-01-14
 101.96.193.183,4,high,67,1,ssh-repeat-offender,15,12,CN,中国,,137718,"Beijing Volcano Engine Technology Co., Ltd.",other,2026-12-16,2026-12-25,2027-01-08
 154.124.98.231,4,high,67,1,ssh-repeat-offender,15,9,SN,塞内加尔,达喀尔,8346,IDDQD-AS,other,2026-12-23,2026-12-23,2027-01-06
+8.155.133.193,4,high,67,1,ssh-repeat-offender,14,6,CN,中国,深圳,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",cloud,2027-01-01,2027-01-01,2027-01-15
 121.229.202.143,4,high,67,1,ssh-repeat-offender,14,11,CN,中国,,134756,CHINANET Nanjing Jishan IDC network,isp,2026-12-25,2026-12-25,2027-01-08
 217.217.213.56,4,high,67,1,ssh-repeat-offender,13,12,IN,印度,,152523,BLAZING BULLET PRIVATE LIMITED,other,2026-12-31,2026-12-31,2027-01-14
 66.240.192.82,4,high,67,1,ssh-repeat-offender,12,6,US,美国,,10439,"CariNet, Inc.",other,2026-12-16,2026-12-28,2027-01-11
