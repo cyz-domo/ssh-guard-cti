@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:47:22Z",
+  "generated_at": "2027-01-02T00:28:45Z",
   "policy": {
     "ttl_days": 14,
     "community_quorum": 2,
@@ -8,15 +8,15 @@
     "unlisted_entries": 0
   },
   "counts": {
-    "total": 44,
-    "high": 44,
+    "total": 40,
+    "high": 40,
     "watch": 0,
-    "ipv4": 44,
+    "ipv4": 40,
     "ipv6": 0,
     "nodes": 2,
     "core_nodes": 1,
     "filtered_never": 0,
-    "expired_pruned": 426
+    "expired_pruned": 430
   },
   "scenarios": [
     {
@@ -47,16 +47,10 @@
     {
       "id": "ssh-repeat-offender",
       "title": "长期惯犯",
-      "count": 44
+      "count": 40
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-19",
-      "label": "12-19",
-      "active": 4,
-      "new": 2
-    },
     {
       "date": "2026-12-20",
       "label": "12-20",
@@ -134,26 +128,32 @@
       "label": "01-01",
       "active": 4,
       "new": 2
+    },
+    {
+      "date": "2027-01-02",
+      "label": "01-02",
+      "active": 0,
+      "new": 0
     }
   ],
   "top_countries": [
     {
       "cc": "CN",
       "country": "中国",
-      "count": 15,
-      "high": 15
+      "count": 14,
+      "high": 14
     },
     {
       "cc": "US",
       "country": "美国",
-      "count": 7,
-      "high": 7
+      "count": 6,
+      "high": 6
     },
     {
       "cc": "VN",
       "country": "越南",
-      "count": 4,
-      "high": 4
+      "count": 3,
+      "high": 3
     },
     {
       "cc": "IN",
@@ -354,14 +354,14 @@
     {
       "type": "other",
       "label": "其他网络",
-      "count": 23,
-      "high": 23
+      "count": 22,
+      "high": 22
     },
     {
       "type": "isp",
       "label": "运营商/宽带",
-      "count": 17,
-      "high": 17
+      "count": 14,
+      "high": 14
     },
     {
       "type": "cloud",
@@ -382,8 +382,8 @@
       "node_id": "core-01",
       "tier": "core",
       "region": "Asia-Pacific",
-      "updated_at": "2027-01-01T18:24:44Z",
-      "active_ips": 44
+      "updated_at": "2027-01-02T00:28:31Z",
+      "active_ips": 40
     }
   ]
 }
