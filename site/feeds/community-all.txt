@@ -1,5 +1,5 @@
 # SSH Guard Community Threat Intelligence (ssh-guard-cti)
-# Generated: 2027-01-02T06:01:21Z | TTL: 14 days | License: MIT
+# Generated: 2027-01-02T06:22:57Z | TTL: 14 days | License: MIT
 # Portal: https://cyz-domo.github.io/ssh-guard-cti/
 # Tier: all active (high + watch) | Count: 40
 219.153.106.29
